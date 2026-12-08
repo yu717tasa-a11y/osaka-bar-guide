@@ -269,10 +269,10 @@ a:focus-visible,summary:focus-visible{outline-color:#ffc2dc}
 .night-guide .facts dd .address-note:before, .facts dd .address-note:before {content:none}
 
 /* セカンド難波：入場料は4列の横スクロール表 */
-#shop-5 .second-entry-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; }
-#shop-5 .second-entry-scroll .price-table { min-width:620px; }
-#shop-5 .second-entry-scroll .price-table th, #shop-5 .second-entry-scroll .price-table td { white-space:nowrap; }
-#shop-5 .second-entry-scroll .price-table th:first-child, #shop-5 .second-entry-scroll .price-table td:first-child { white-space:normal; min-width:185px; }
+#shop-4 .second-entry-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+#shop-4 .second-entry-scroll .price-table { min-width:620px; }
+#shop-4 .second-entry-scroll .price-table th, #shop-4 .second-entry-scroll .price-table td { white-space:nowrap; }
+#shop-4 .second-entry-scroll .price-table th:first-child, #shop-4 .second-entry-scroll .price-table td:first-child { white-space:normal; min-width:185px; }
 
 
 /* 運営者コメント：初期状態は閉じた状態 */
@@ -299,24 +299,24 @@ a:focus-visible,summary:focus-visible{outline-color:#ffc2dc}
 .night-guide .shop-section:has(+ .operator-comment-section) { margin-bottom: 0; padding-bottom: 0; }
 
 /* セカンド難波：横スクロールは維持しつつ、列間の余白を縮小 */
-#shop-5 .second-entry-scroll .price-table {
+#shop-4 .second-entry-scroll .price-table {
   width: 100%; min-width: 440px; table-layout: fixed;
   font-size: 12px;
 }
-#shop-5 .second-entry-scroll .price-table th,
-#shop-5 .second-entry-scroll .price-table td {
+#shop-4 .second-entry-scroll .price-table th,
+#shop-4 .second-entry-scroll .price-table td {
   padding: 11px 6px; white-space: nowrap; overflow-wrap: normal;
 }
-#shop-5 .second-entry-scroll .price-table th:first-child,
-#shop-5 .second-entry-scroll .price-table td:first-child {
+#shop-4 .second-entry-scroll .price-table th:first-child,
+#shop-4 .second-entry-scroll .price-table td:first-child {
   width: 142px; min-width: 0; white-space: normal; line-height: 1.6;
 }
-#shop-5 .second-entry-scroll .price-table th:nth-child(2),
-#shop-5 .second-entry-scroll .price-table td:nth-child(2) { width: 101px; }
-#shop-5 .second-entry-scroll .price-table th:nth-child(3),
-#shop-5 .second-entry-scroll .price-table td:nth-child(3) { width: 91px; }
-#shop-5 .second-entry-scroll .price-table th:nth-child(4),
-#shop-5 .second-entry-scroll .price-table td:nth-child(4) { width: 106px; }
+#shop-4 .second-entry-scroll .price-table th:nth-child(2),
+#shop-4 .second-entry-scroll .price-table td:nth-child(2) { width: 101px; }
+#shop-4 .second-entry-scroll .price-table th:nth-child(3),
+#shop-4 .second-entry-scroll .price-table td:nth-child(3) { width: 91px; }
+#shop-4 .second-entry-scroll .price-table th:nth-child(4),
+#shop-4 .second-entry-scroll .price-table td:nth-child(4) { width: 106px; }
 
 /* Madonna 1位バッジ：画面に入ったときだけ上品に輝く */
 #madonna .rank-one-sparkle { position:relative; display:inline-flex; align-items:center; gap:7px; isolation:isolate; overflow:visible; }
@@ -372,7 +372,7 @@ a:focus-visible,summary:focus-visible{outline-color:#ffc2dc}
   .night-guide .price-table-wrap:has(.price-table thead th:nth-child(3):last-child) .price-table {
     font-size: 12px;
   }
-  #shop-5 .second-entry-scroll .price-table { font-size: 13px; }
+  #shop-4 .second-entry-scroll .price-table { font-size: 13px; }
 }
 
 
