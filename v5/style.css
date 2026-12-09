@@ -798,3 +798,25 @@ a:focus-visible,summary:focus-visible{outline-color:#ffc2dc}
 .v5-feature-grid>div{border-color:#d89a7466;color:#fff1f7;font-weight:600}
 @media(max-width:800px){.v2-home #contents.v5-contents .toc>a{min-height:46px;border-radius:9px;padding:6px 6px;gap:5px}.v5-label{font-size:clamp(10px,2.95vw,14px);letter-spacing:0}.v5-contents .v5-icon{width:21px;height:21px}.v5-feature-grid .v5-icon{width:24px;height:24px}.v5-menu-title{font-size:clamp(18px,5vw,27px)}}
 @media(max-width:350px){.v2-home #contents.v5-contents .toc>a{padding:5px;gap:3px}.v5-label{font-size:10px}.v5-contents .toc .v5-icon{width:17px;height:17px}}
+
+/* V5 refinement: softer glow, compact labels */
+.v2-home .v5-hero h1{text-shadow:0 2px 5px #080309,0 0 8px #e35c9825}
+.v2-home .v5-hero h1 em{text-shadow:0 1px 3px #240713,0 0 8px #f5539d40}
+.v5-crown .v5-icon{filter:drop-shadow(0 0 3px #eab14b55)}
+.v2-home .v5-hero .v2-actions .hero-cta{background:linear-gradient(180deg,#782b48,#481329)!important;border:1.5px solid #eac78c!important;box-shadow:inset 0 0 5px #ffb65b25,0 0 6px #ffba5d40!important}
+.v2-home .v5-hero .v2-actions .v2-secondary{background:linear-gradient(180deg,#69243f,#391326);border:1.5px solid #e79abd;box-shadow:inset 0 0 5px #f95caa25,0 0 6px #f95caa35}
+.v2-home .v5-menu-title{text-shadow:0 0 5px #ff91bc55}
+.v5-menu-title:before,.v5-menu-title:after{height:1px;background:linear-gradient(90deg,transparent,#e6a3bf,transparent);box-shadow:0 0 5px #ff599a55}
+.v2-home #contents.v5-contents .toc>a{border:1px solid #d88aaf;background:linear-gradient(180deg,#512039,#321224 60%,#26101e);box-shadow:inset 0 1px 3px #ffb4d225,0 0 5px #ef4a8d30}
+.v2-home #contents.v5-contents .toc>a:hover,.v2-home #contents.v5-contents .toc>a:focus-visible{background:linear-gradient(180deg,#692a46,#41172e);box-shadow:0 0 7px #ff6aa550}
+.v5-contents .v5-icon{color:#f6c1d8;filter:drop-shadow(0 0 2px #f8328060)}
+.v5-contents .v5-beginner{filter:drop-shadow(0 0 2px #f4df7244)}
+.v5-chevron{text-shadow:none}
+.v5-features{box-shadow:inset 0 0 6px #e5b55e18,0 0 5px #e7bd7620}
+.v5-features h2{text-shadow:0 0 4px #dfb15333}
+@media(max-width:800px){
+.v2-home #contents.v5-contents .toc>a[href="#minami-ranking"]{gap:4px;padding-inline:5px}
+.v2-home #contents.v5-contents .toc>a[href="#minami-ranking"] .v5-label{font-size:clamp(8px,2.55vw,12px);white-space:nowrap;letter-spacing:-.025em}
+.v2-home #contents.v5-contents .toc>a[href="#minami-ranking"] .v5-icon{width:19px;height:19px}
+.v2-home #contents.v5-contents .toc>a[href="#minami-ranking"] .v5-chevron{font-size:19px}
+}
