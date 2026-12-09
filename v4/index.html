@@ -129,6 +129,16 @@
 .shop-heading-keyword{display:block;font-size:clamp(12px,3.2vw,15px);font-weight:500;line-height:1.6;color:#d7a6be;margin-top:5px;letter-spacing:normal;white-space:normal;overflow-wrap:anywhere}
 .minami-accordion>summary>span:first-child{min-width:0}
 .minami-accordion>summary>.accordion-indicator{flex-shrink:0}
+</style><style>
+/* Preserve Second table layout in repeated cards. */
+:is(#rank-2-second-namba,#rank-3-second-namba) .second-entry-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+:is(#rank-2-second-namba,#rank-3-second-namba) .second-entry-scroll .price-table{width:100%;min-width:440px;table-layout:fixed;font-size:12px}
+:is(#rank-2-second-namba,#rank-3-second-namba) .second-entry-scroll .price-table :is(th,td){padding:11px 6px;white-space:nowrap;overflow-wrap:normal}
+:is(#rank-2-second-namba,#rank-3-second-namba) .second-entry-scroll .price-table :is(th,td):first-child{width:142px;min-width:0;white-space:normal;line-height:1.6}
+:is(#rank-2-second-namba,#rank-3-second-namba) .second-entry-scroll .price-table :is(th,td):nth-child(2){width:101px}
+:is(#rank-2-second-namba,#rank-3-second-namba) .second-entry-scroll .price-table :is(th,td):nth-child(3){width:91px}
+:is(#rank-2-second-namba,#rank-3-second-namba) .second-entry-scroll .price-table :is(th,td):nth-child(4){width:106px}
+@media(max-width:430px){:is(#rank-2-second-namba,#rank-3-second-namba) .second-entry-scroll .price-table{font-size:13px}}
 </style></head>
 <body class="v2-home" id="top">
 <header class="header">
@@ -163,15 +173,6 @@
 <nav aria-label="ページ内の項目と店舗一覧" class="toc"><a href="#shops"><small>01 / BEGINNER RANKING</small><span class="v2-toc-label">大阪で初心者におすすめのハプバーランキング</span></a><a href="#women-ranking"><small>02 / FOR WOMEN</small><span class="v2-toc-label">大阪で女性におすすめのハプバーランキング</span></a><a href="#minami-ranking"><small>03 / MINAMI RANKING</small><span class="v2-toc-label">難波・心斎橋（ミナミ）エリア総合ランキング</span></a><a href="#minami"><small>04 / MINAMI</small><span class="v2-toc-label">難波・心斎橋（ミナミ）のその他のハプニングバー一覧</span></a><a href="#kita"><small>05 / KITA</small><span class="v2-toc-label">梅田・北新地・京橋のハプニングバー一覧</span></a><a href="#comparison"><small>06 / PRICE</small><span class="v2-toc-label">大阪のハプニングバー料金比較表</span></a><a href="#beginner"><small>07 / BEGINNER GUIDE</small><span class="v2-toc-label">ハプニングバーとは？初心者ガイド</span></a><a href="#steps"><small>08 / STEPS</small><span class="v2-toc-label">ハプニングバーの楽しみ方・来店の流れ</span></a><a href="#rules"><small>09 / MANNERS</small><span class="v2-toc-label">ハプニングバーのルール・マナー・注意事項</span></a><a href="#faq"><small>10 / FAQ</small><span class="v2-toc-label">大阪のハプニングバーに関するよくある質問</span></a><a href="#methodology"><small>11 / METHODOLOGY</small><span class="v2-toc-label">ランキングの評価基準・調査方法</span></a><a href="#conclusion"><small>12 / SUMMARY</small><span class="v2-toc-label">まとめ</span></a></nav>
 </div>
 </section>
-
-
-
-
-
-
-
-
-
 <section class="section" id="shops"><div class="container"><div class="section-heading"><div aria-hidden="true" class="editorial-mark"><span>BEGINNER RANKING</span></div><h2>大阪で初心者におすすめのハプバーランキング</h2><div aria-hidden="true" class="editorial-divider"></div><div class="v3-intro"><p>近年、ハプニングバーは「ハプバー」という略称で親しまれるようになっています。</p><p>しかし、「怖い場所」というイメージから、興味はあってもなかなか一歩を踏み出せない方も多いのではないでしょうか？</p><p>私自身も初めてのときは、お店に電話することすら迷ったほどです（笑）。</p><p>しかし、実際に行ってみると想像とは全く異なり、居心地も良く、そこから私のハプバー人生がスタートしました。</p><p>大阪には数多くのハプニングバーがあり、初心者向けのMadonna（マドンナ）をはじめ、経験者向けの店舗など、それぞれに異なる特徴があります。</p><p>初めての方は、まずは当サイトの「初心者におすすめのハプニングバー」から、自分に合ったお店を探してみてください。</p></div></div><div class="night-guide"><div class="shop-cards"><article class="shop-card" data-editorial-rank="1" id="madonna"><div aria-label="Madonna 店内写真" class="madonna-gallery" role="region"><div class="gallery-frame"><div aria-label="左右にスクロールして写真を切り替え" class="gallery-track" tabindex="0"><div class="madonna-photo"><img alt="Madonna 店内写真 1" loading="lazy" onerror="this.hidden=true" src="image/madonna1.jpg"/><span>Madonna 1</span></div><div class="madonna-photo"><img alt="Madonna 店内写真 2" loading="lazy" onerror="this.hidden=true" src="image/madonna2.jpg"/><span>Madonna 2</span></div><div class="madonna-photo"><img alt="Madonna 店内写真 3" loading="lazy" onerror="this.hidden=true" src="image/madonna3.jpg"/><span>Madonna 3</span></div></div><button aria-label="前の写真" class="gallery-arrow prev" type="button">❮</button><button aria-label="次の写真" class="gallery-arrow next" type="button">❯</button></div><div class="gallery-dots"><button aria-current="true" aria-label="写真1を表示" type="button"></button><button aria-current="false" aria-label="写真2を表示" type="button"></button><button aria-current="false" aria-label="写真3を表示" type="button"></button></div><p aria-live="polite" class="gallery-caption">1 / 3　左右にスライドして店内を見る</p></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-gold"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 1位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">Madonna（マドンナ）<span class="shop-heading-keyword">大阪・心斎橋の初心者向けハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>スタッフによるルールやマナーの説明が丁寧</li><li>初心者への手厚いサポート体制</li><li>一人での来店でも馴染みやすい雰囲気</li><li>常連客だけでなく、初心者の来店も多い</li><li>入店のハードルが低く、初めてでも入りやすい</li><li>会話や交流だけでも十分に楽しめる</li><li>ダーツやカラオケなどの娯楽設備が充実</li><li>女性来店者数が大阪No.1で、男女ともに交流のきっかけを作りやすい</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>大阪で初めてハプニングバーに行くなら、個人的に最もおすすめしたいお店がMadonna（マドンナ）です。</p><p>私自身も何度も足を運んでいますが、一番の魅力はスタッフの初心者に対するサポートの手厚さです。ルールやマナーの説明が丁寧で、常連さんも優しく、ギスギスした雰囲気がありません。</p><p>女性の来店も多く、男女ともに一人で来店しても馴染みやすい環境だと思います。</p><p>ダーツやカラオケ、Nintendo Switchなどの娯楽設備も充実しているため、会話が苦手な方でも楽しみやすいのが魅力です。</p><p>「ハプバーに興味はあるけど怖い」「一人で行くのは不安」という方には、ぜひ候補に入れていただきたいお店です。</p><p>大阪で初めてのハプバーを探しているなら、まずはMadonnaがおすすめです！</p></div></details></section><details class="v3-shop-info" id="minami-madonna"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section" id="madonna-info">
 <h4 class="shop-section-heading">
           基本情報
@@ -511,8 +512,6 @@
            </p>
 </div>
 </details>
-
-
 </section></div></details><div class="shop-actions">
 <a class="official-button" href="https://club-madonna.jp/" rel="noopener noreferrer" target="_blank">
            Madonna公式サイトを見る
@@ -818,12 +817,1288 @@
 <h5>時間帯別の入店料</h5><div class="price-table-wrap"><table class="price-table"><thead><tr><th>時間帯</th><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><th>昼の部</th><td>6,000円</td><td>0円</td><td>6,000円</td></tr><tr><th>夜の部</th><td>8,000円</td><td>0円</td><td>8,000円</td></tr><tr><th>深夜の部</th><td>6,000円</td><td>0円</td><td>6,000円</td></tr></tbody></table></div>
 <p class="shop-detail-note">上記入店料にはソフトドリンク・アルコールの飲み放題が含まれます（一部ドリンクは有料）。夜の部への延長は＋5,000円、深夜の部への延長は＋3,000円。金・土・祝前日および長期休暇期間は週末料金として＋1,000円。来店予告掲示板への書き込みがない場合も＋1,000円です。</p>
 <p class="shop-detail-note">※営業時間や料金は変更される場合があります。詳細は公式サイトでご確認ください。</p>
-</section></div></details><div class="shop-actions"><a class="official-button" href="https://secret-club.net/" rel="noopener noreferrer" target="_blank">SECRET公式サイトを見る <span aria-hidden="true">↗</span></a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article></div></div><p class="v3-inline-link"><a href="#beginner">初めての方はこちら：初心者ガイド →</a></p></div></section><section class="section" id="women-ranking"><div class="container"><div class="section-heading"><div aria-hidden="true" class="editorial-mark"><span>FOR WOMEN</span></div><h2>大阪で女性におすすめのハプバーランキング</h2><div aria-hidden="true" class="editorial-divider"></div><div class="v3-intro"><p>先ほどは男女問わず、初心者におすすめのハプバーをご紹介しましたが、今回は女性に重点を置き、大阪で女性におすすめできるハプニングバーをピックアップしました。</p><p>コスプレの種類やアメニティの充実度、女性専用席の有無、スタッフのサポート、店内の雰囲気などを総合的に評価し、女性が馴染みやすく、快適に楽しめる店舗をランキング形式でご紹介します。</p><p>あくまでも私自身の主観や口コミなどを参考にしたランキングとなります。</p><p>初心者向けランキングと重複する店舗もありますが、女性の方はぜひお店選びの参考にしてみてください。</p></div></div><div class="night-guide"><div class="shop-cards"><article class="shop-card" data-editorial-rank="1" id="rank-2-madonna"><div aria-label="Madonna 店内写真" class="madonna-gallery" role="region"><div class="gallery-frame"><div aria-label="左右にスクロールして写真を切り替え" class="gallery-track" tabindex="0"><div class="madonna-photo"><img alt="Madonna 店内写真 1" loading="lazy" onerror="this.hidden=true" src="image/madonna1.jpg"/><span>Madonna 1</span></div><div class="madonna-photo"><img alt="Madonna 店内写真 2" loading="lazy" onerror="this.hidden=true" src="image/madonna2.jpg"/><span>Madonna 2</span></div><div class="madonna-photo"><img alt="Madonna 店内写真 3" loading="lazy" onerror="this.hidden=true" src="image/madonna3.jpg"/><span>Madonna 3</span></div></div><button aria-label="前の写真" class="gallery-arrow prev" type="button">❮</button><button aria-label="次の写真" class="gallery-arrow next" type="button">❯</button></div><div class="gallery-dots"><button aria-current="true" aria-label="写真1を表示" type="button"></button><button aria-current="false" aria-label="写真2を表示" type="button"></button><button aria-current="false" aria-label="写真3を表示" type="button"></button></div><p aria-live="polite" class="gallery-caption">1 / 3　左右にスライドして店内を見る</p></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-gold"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 1位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">Madonna（マドンナ）<span class="shop-heading-keyword">大阪・心斎橋の初心者向けハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>女性向けのアメニティが豊富</li><li>女性来店者数が大阪トップクラス</li><li>コスプレの種類・着数が豊富</li><li>ReFa（リファ）などのドライヤーやヘアアイロンを完備</li><li>デリケートゾーン専用ソープを完備</li><li>ダーツやカラオケなどの娯楽設備が充実</li><li>携帯電話を使用できる専用スペースがある</li><li>女性専用席が設けられている</li><li>iroha（イロハ）の潤滑ゼリーを完備</li><li>使い捨てショーツが用意されている</li><li>トイレや水回りが綺麗</li><li>店内全体に清潔感がある</li><li>マスターが優しく、気軽に相談できる</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>大阪のハプニングバーの中でも、女性目線での設備やサービスが特に充実していると感じるのがMadonna（マドンナ）です。</p><p>ヘアアイロン、カミソリ、ヘアスプレー、歯ブラシ、マウスウォッシュ、潤滑ゼリー、使い捨てショーツなど、女性に必要なアメニティが驚くほど揃っています（笑）。</p><p>コスプレの種類も非常に豊富で、個人的には全国でもトップクラスだと思います。</p><p>店内はお洒落で清潔感があり、トイレやシャワー室などの水回りも綺麗です。女性専用席も設けられているため、ゆっくり休憩できるのも嬉しいポイントです。</p><p>女性の来店が多く、女性同士でも交流しやすい雰囲気があります。</p><p>大阪で女性一人でも馴染みやすいハプバーや、清潔感・アメニティ・居心地の良さを重視したお店を探している方には、特におすすめしたい店舗です。</p></div></details></section><div class="shop-actions"><a class="back-to-list v3-detail-link" href="#minami-madonna">基本情報・料金・営業時間を見る ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="2" id="rank-2-rose"><div class="shop-photo-placeholder"><img alt="ROSEの店舗画像" loading="lazy" onerror="this.hidden=true" src="image/rose.jpg"/><span>店舗写真（準備中）</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-silver"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 2位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">ROSE（ローズ）<span class="shop-heading-keyword">大阪最大級のハプニングバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>女性向けのアメニティが豊富</li><li>女性同士で仲良くなりやすく、女友達ができやすい環境</li><li>女性スタッフがいる</li><li>ReFa（リファ）などのドライヤーやヘアアイロンを完備</li><li>デリケートゾーン専用ソープを完備</li><li>Malymoon（マリームーン）などの高級コスプレを完備</li><li>ダーツやカラオケなどの娯楽設備が充実</li><li>携帯電話の充電ができる</li><li>女性専用席が設けられている</li><li>iroha（イロハ）の潤滑ゼリーを完備</li><li>使い捨てショーツが用意されている</li><li>トイレや水回りが綺麗</li><li>店内全体に清潔感がある</li><li>スタッフが優しく、親しみやすい</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>ROSE（ローズ）は、大阪のハプニングバーの中でも、女性が快適に過ごせる環境づくりに力を入れているお店だと思います。</p><p>女性は入会金・入場料・ドリンクがすべて無料で、ReFa（リファ）の美容家電やデリケートゾーン専用ソープ、使い捨てショーツなど、女性向けのアメニティも非常に充実しています。</p><p>Malymoon（マリームーン）などの人気ブランドのコスプレが用意されているのも、女性には嬉しいポイントです。</p><p>店内や水回りも綺麗で、女性専用席やゆったりとくつろげるフラットシートもあります。</p><p>女性同士で仲良くなりやすい雰囲気があり、女友達を作りたい方にもおすすめです。</p><p>大阪でお洒落な空間や清潔感、女性向けサービスを重視してハプバーを探しているなら、ROSEはぜひ候補に入れていただきたいお店です。</p></div></details></section><div class="shop-actions"><a class="back-to-list v3-detail-link" href="#minami-rose">基本情報・料金・営業時間を見る ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="3" id="rank-2-second-namba"><div class="shop-photo-placeholder"><img alt="セカンド難波の店舗写真" loading="lazy" onerror="this.hidden=true" src="image/second-namba.jpg"/><span>店舗写真 05</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-bronze"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 3位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">Second難波<span class="shop-heading-keyword">谷町九丁目のハプニングバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>カウンターに椅子がなく、一人になりにくい環境</li><li>オーナーが優しく、気軽に相談できる</li><li>コスプレの種類が充実</li><li>店内に清潔感がある</li><li>使い捨てショーツを完備</li><li>女性客が親しみやすく、女性同士で仲良くなりやすい</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>Second難波（セカンドナンバ）は、オーナーの優しさとアットホームな雰囲気が印象的な、大阪のハプニングバーです。</p><p>女性スタッフも在籍しており、女性のお客様も気さくな方が多いため、女性一人でも馴染みやすいお店だと思います。</p><p>店内には清潔感があり、使い捨てショーツなどの女性向けアメニティや、さまざまなコスプレも用意されています。</p><p>壁にはコスプレ写真が飾られているので、実際に着用したときのイメージがしやすく、衣装選びの参考にもなります。</p><p>個人的には、ゼブラ柄のカウンターがとても可愛くて印象的でした（笑）。</p><p>賑やかすぎるお店が苦手な女性や、ゆっくりと会話を楽しみながら過ごしたい女性には、ぜひ一度足を運んでいただきたいハプバーです。</p></div></details></section><div class="shop-actions"><a class="back-to-list v3-detail-link" href="#minami-second-namba">基本情報・料金・営業時間を見る ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="4" id="rank-2-secret"><div class="shop-photo-placeholder"><img alt="SECRETの店舗写真（追加予定）" loading="lazy" onerror="this.hidden=true" src="image/secret.jpg"/><span>店舗写真（準備中）</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-rose"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 4位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">SECRET（シークレット）<span class="shop-heading-keyword">心斎橋のゴシック調のハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>店内全体に清潔感がある</li><li>トイレが綺麗</li><li>女性スタッフが在籍している</li><li>コスプレを完備</li><li>しっとりとした落ち着きのある雰囲気</li><li>お洒落で洗練された店内</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>シークレットは、大阪のハプニングバーの中でも、ゴシック調のお洒落な内装が印象的なお店です。</p><p>店内は清潔感があり、日常とは少し違った特別な空間で、ゆっくりと過ごすことができます。</p><p>昔から美男美女が多いと噂されているお店で、個人的にも綺麗な女性が多い印象があります。</p><p>女性スタッフが在籍しているほか、コスプレも用意されており、女性ならではの楽しみ方ができるのも魅力の一つです。</p><p>エレベーターがないため、お店に辿り着くまでに長い階段を上らなければなりませんが、ちょっとした運動には良いかもしれません（笑）。</p><p>また、梅田にはディアーズという姉妹店もありますので、それぞれのお店の雰囲気を楽しんでみるのもおすすめです。</p><p>大阪でお洒落な内装や清潔感、落ち着いた雰囲気を重視してハプバーを選びたい女性には、ぜひ一度遊びに行っていただきたいお店です。</p></div></details></section><div class="shop-actions"><a class="back-to-list v3-detail-link" href="#minami-secret">基本情報・料金・営業時間を見る ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="5" id="rank-kuroneko"><div class="shop-photo-placeholder"><img alt="くろねこの店舗写真" loading="lazy" onerror="this.hidden=true" src="image/kuroneko.jpg"/><span>店舗写真 04</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-rose"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 5位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">くろねこ<span class="shop-heading-keyword">心斎橋のダーツ・カラオケがあるハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>トイレが綺麗で清潔感がある</li><li>ReFa（リファ）などのヘアドライヤーを完備</li><li>女性向けのアメニティが豊富</li><li>ゆったりとくつろげるフラットシート席がある</li><li>コスプレを完備</li><li>女性スタッフが在籍している</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>くろねこは、大阪のハプニングバーの中でも比較的新しいお店で、店内の清潔感や女性向けの設備が魅力的なハプバーです。</p><p>シャワー室が2室、トイレが2つあり、水回りも綺麗です。ReFa（リファ）のドライヤーや女性向けのアメニティも用意されており、女性目線での配慮を感じられます。</p><p>コスプレも用意されているほか、ゆったりとくつろげるフラットシートもあるので、自分のペースで過ごしやすいお店だと思います。</p><p>また、女性スタッフが在籍しているのも嬉しいポイントです。</p><p>年齢制限が50歳までということもあり、比較的若い男女が多く集まっている印象です。</p><p>カラオケやシーシャ、ダーツなどの娯楽設備も充実しているため、ハプニングだけでなく、会話やお酒を楽しみながら過ごすこともできます。</p><p>大阪で清潔感のあるハプバーを探している女性や、比較的若い年齢層のお客様と交流を楽しみたい女性には、ぜひ一度遊びに行っていただきたいお店です。</p></div></details></section><details class="v3-shop-info" id="minami-kuroneko"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section"><h4 class="shop-section-heading">基本情報</h4>
+</section></div></details><div class="shop-actions"><a class="official-button" href="https://secret-club.net/" rel="noopener noreferrer" target="_blank">SECRET公式サイトを見る <span aria-hidden="true">↗</span></a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article></div></div><p class="v3-inline-link"><a href="#beginner">初めての方はこちら：初心者ガイド →</a></p></div></section><section class="section" id="women-ranking"><div class="container"><div class="section-heading"><div aria-hidden="true" class="editorial-mark"><span>FOR WOMEN</span></div><h2>大阪で女性におすすめのハプバーランキング</h2><div aria-hidden="true" class="editorial-divider"></div><div class="v3-intro"><p>先ほどは男女問わず、初心者におすすめのハプバーをご紹介しましたが、今回は女性に重点を置き、大阪で女性におすすめできるハプニングバーをピックアップしました。</p><p>コスプレの種類やアメニティの充実度、女性専用席の有無、スタッフのサポート、店内の雰囲気などを総合的に評価し、女性が馴染みやすく、快適に楽しめる店舗をランキング形式でご紹介します。</p><p>あくまでも私自身の主観や口コミなどを参考にしたランキングとなります。</p><p>初心者向けランキングと重複する店舗もありますが、女性の方はぜひお店選びの参考にしてみてください。</p></div></div><div class="night-guide"><div class="shop-cards"><article class="shop-card" data-editorial-rank="1" id="rank-2-madonna"><div aria-label="Madonna 店内写真" class="madonna-gallery" role="region"><div class="gallery-frame"><div aria-label="左右にスクロールして写真を切り替え" class="gallery-track" tabindex="0"><div class="madonna-photo"><img alt="Madonna 店内写真 1" loading="lazy" onerror="this.hidden=true" src="image/madonna1.jpg"/><span>Madonna 1</span></div><div class="madonna-photo"><img alt="Madonna 店内写真 2" loading="lazy" onerror="this.hidden=true" src="image/madonna2.jpg"/><span>Madonna 2</span></div><div class="madonna-photo"><img alt="Madonna 店内写真 3" loading="lazy" onerror="this.hidden=true" src="image/madonna3.jpg"/><span>Madonna 3</span></div></div><button aria-label="前の写真" class="gallery-arrow prev" type="button">❮</button><button aria-label="次の写真" class="gallery-arrow next" type="button">❯</button></div><div class="gallery-dots"><button aria-current="true" aria-label="写真1を表示" type="button"></button><button aria-current="false" aria-label="写真2を表示" type="button"></button><button aria-current="false" aria-label="写真3を表示" type="button"></button></div><p aria-live="polite" class="gallery-caption">1 / 3　左右にスライドして店内を見る</p></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-gold"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 1位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">Madonna（マドンナ）<span class="shop-heading-keyword">大阪・心斎橋の初心者向けハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>女性向けのアメニティが豊富</li><li>女性来店者数が大阪トップクラス</li><li>コスプレの種類・着数が豊富</li><li>ReFa（リファ）などのドライヤーやヘアアイロンを完備</li><li>デリケートゾーン専用ソープを完備</li><li>ダーツやカラオケなどの娯楽設備が充実</li><li>携帯電話を使用できる専用スペースがある</li><li>女性専用席が設けられている</li><li>iroha（イロハ）の潤滑ゼリーを完備</li><li>使い捨てショーツが用意されている</li><li>トイレや水回りが綺麗</li><li>店内全体に清潔感がある</li><li>マスターが優しく、気軽に相談できる</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>大阪のハプニングバーの中でも、女性目線での設備やサービスが特に充実していると感じるのがMadonna（マドンナ）です。</p><p>ヘアアイロン、カミソリ、ヘアスプレー、歯ブラシ、マウスウォッシュ、潤滑ゼリー、使い捨てショーツなど、女性に必要なアメニティが驚くほど揃っています（笑）。</p><p>コスプレの種類も非常に豊富で、個人的には全国でもトップクラスだと思います。</p><p>店内はお洒落で清潔感があり、トイレやシャワー室などの水回りも綺麗です。女性専用席も設けられているため、ゆっくり休憩できるのも嬉しいポイントです。</p><p>女性の来店が多く、女性同士でも交流しやすい雰囲気があります。</p><p>大阪で女性一人でも馴染みやすいハプバーや、清潔感・アメニティ・居心地の良さを重視したお店を探している方には、特におすすめしたい店舗です。</p></div></details></section><details class="v3-shop-info" id="rank-2-madonna-minami-madonna"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section" id="rank-2-madonna-madonna-info">
+<h4 class="shop-section-heading">
+          基本情報
+         </h4>
+<dl class="facts">
+<div>
+<dt>
+            店名
+           </dt>
+<dd>
+            Madonna（マドンナ）
+           </dd>
+</div>
+<div>
+<dt>
+            所在地
+           </dt>
+<dd>
+            大阪市中央区東心斎橋2丁目2-29付近
+            
+<small class="address-note">付近に到着後、店舗へ電話し、案内を受けます。</small></dd>
+</div>
+<div>
+<dt>
+            最寄り駅
+           </dt>
+<dd>
+            長堀橋駅・日本橋駅・心斎橋駅・難波駅
+           </dd>
+</div>
+<div>
+<dt>
+            営業時間
+           </dt>
+<dd>
+            13:00〜翌5:00
+           </dd>
+</div>
+<div>
+<dt>
+            電話番号
+           </dt>
+<dd>
+            090-6674-3344
+           </dd>
+</div>
+<div><dt>入店条件</dt><dd>男女とも45歳まで</dd></div>
+</dl>
+</section><section class="shop-section" id="rank-2-madonna-madonna-price">
+<h4 class="shop-section-heading">
+          Madonnaの料金・営業時間
+         </h4>
+<h5>
+          入会金（初来店時のみ）
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              単独男性
+             </th>
+<th>
+              単独女性
+             </th>
+<th>
+              カップル
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+              10,000円
+             </td>
+<td>
+              0円
+             </td>
+<td>
+              5,000円
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<h5>
+          営業時間と部の区分
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              時間帯
+             </th>
+<th>
+              営業時間
+             </th>
+<th>
+              入場の注意
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              昼の部（1部）
+             </th>
+<td>
+              13:00〜19:00
+             </td>
+<td>
+              16:20までの入場が昼の部扱い
+             </td>
+</tr>
+<tr>
+<th>
+              夕の部（1.5部）
+             </th>
+<td>
+              16:30〜23:30
+             </td>
+<td>
+              19:00以降の入場は夜の部扱い
+             </td>
+</tr>
+<tr>
+<th>
+              夜の部（2部）
+             </th>
+<td>
+              19:00〜翌5:00
+             </td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h5>
+          時間帯別の入場料
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              時間帯
+             </th>
+<th>
+              単独男性
+             </th>
+<th>
+              単独女性
+             </th>
+<th>
+              カップル
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              昼の部
+             </th>
+<td>
+              6,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              4,000円
+             </td>
+</tr>
+<tr>
+<th>
+              夕の部
+             </th>
+<td>
+              7,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              5,000円
+             </td>
+</tr>
+<tr>
+<th>
+              夜の部
+             </th>
+<td>
+              8,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              6,000円
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="shop-detail-note extra-fee-note">金・土・祝前日の夕の部・夜の部は、単独男性・カップル各＋2,000円（単独女性は追加料金なし）。昼の部から夜の部への延長は夜の部入場料から2,000円引き、飲み放題料金は別途必要です。夕の部から夜の部への延長は飲み放題込みで5,000円です。</p><div class="price-note">
+<strong>
+           来店予告割引
+          </strong>
+<p>
+           各時間帯の入場料は、来店予告で1,000円引きとなります。単独女性は割引適用で0円です。
+          </p>
+</div>
+<h5>
+          飲み放題料金・アルコール
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              区分
+             </th>
+<th>
+              飲み放題料金
+             </th>
+<th>
+              アルコール
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              単独男性
+             </th>
+<td>
+              1,000円
+             </td>
+<td>
+              1杯500円の追加料金
+             </td>
+</tr>
+<tr>
+<th>
+              単独女性
+             </th>
+<td>
+              0円
+             </td>
+<td>
+              飲み放題に含む
+             </td>
+</tr>
+<tr>
+<th>
+              カップル
+             </th>
+<td>
+              1,000円
+             </td>
+<td>
+              男性のみ1杯500円／女性は飲み放題
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<details class="sim-toggle">
+<summary>
+           料金シミュレーションを表示する
+          </summary>
+<div class="price-note">
+<h4 class="simulation-title">
+            料金シミュレーション
+           </h4>
+<div class="simulation-case">
+<p class="simulation-heading">
+             ① 新規の単独男性が水曜日（平日）の夕の部を利用する場合
+            </p>
+<p class="simulation-condition">
+             来店予告あり・アルコールなし
+            </p>
+<div class="simulation-breakdown">
+<p>
+              入会金：10,000円
+             </p>
+<p>
+              入場料（割引後）：6,000円
+             </p>
+<p>
+              ソフトドリンク飲み放題：1,000円
+             </p>
+</div>
+<p class="simulation-total">
+             合計：
+             <strong>
+              17,000円
+             </strong>
+</p>
+</div>
+<div class="simulation-case">
+<p class="simulation-heading">
+             ② 会員(2回目以降来店)の単独男性が土曜日の夜の部を利用する場合
+            </p>
+<p class="simulation-condition">
+             来店予告あり・アルコール2杯注文
+            </p>
+<div class="simulation-breakdown">
+<p>
+              入会金：なし
+             </p>
+<p>
+              入場料（割引後）：7,000円
+             </p>
+<p>
+              休日料金：2,000円
+             </p>
+<p>
+              ソフトドリンク飲み放題：1,000円
+             </p>
+<p>
+              アルコール2杯：1,000円
+             </p>
+</div>
+<p class="simulation-total">
+             合計：
+             <strong>
+              11,000円
+             </strong>
+</p>
+</div>
+<p class="simulation-disclaimer">
+            ※上記は記載条件で利用した場合の料金目安です。
+    実際の料金はキャンペーン等によって異なる場合があります。
+           </p>
+</div>
+</details>
+</section></div></details><div class="shop-actions">
+<a class="official-button" href="https://club-madonna.jp/" rel="noopener noreferrer" target="_blank">
+           Madonna公式サイトを見る
+           <span aria-hidden="true">
+            ↗
+           </span>
+</a><a class="sub-link" href="https://www.club-madonna.jp/charge" rel="noopener noreferrer" target="_blank">公式サイトで最新の料金を確認 ↗</a>
+<a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="2" id="rank-2-rose"><div class="shop-photo-placeholder"><img alt="ROSEの店舗画像" loading="lazy" onerror="this.hidden=true" src="image/rose.jpg"/><span>店舗写真（準備中）</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-silver"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 2位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">ROSE（ローズ）<span class="shop-heading-keyword">大阪最大級のハプニングバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>女性向けのアメニティが豊富</li><li>女性同士で仲良くなりやすく、女友達ができやすい環境</li><li>女性スタッフがいる</li><li>ReFa（リファ）などのドライヤーやヘアアイロンを完備</li><li>デリケートゾーン専用ソープを完備</li><li>Malymoon（マリームーン）などの高級コスプレを完備</li><li>ダーツやカラオケなどの娯楽設備が充実</li><li>携帯電話の充電ができる</li><li>女性専用席が設けられている</li><li>iroha（イロハ）の潤滑ゼリーを完備</li><li>使い捨てショーツが用意されている</li><li>トイレや水回りが綺麗</li><li>店内全体に清潔感がある</li><li>スタッフが優しく、親しみやすい</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>ROSE（ローズ）は、大阪のハプニングバーの中でも、女性が快適に過ごせる環境づくりに力を入れているお店だと思います。</p><p>女性は入会金・入場料・ドリンクがすべて無料で、ReFa（リファ）の美容家電やデリケートゾーン専用ソープ、使い捨てショーツなど、女性向けのアメニティも非常に充実しています。</p><p>Malymoon（マリームーン）などの人気ブランドのコスプレが用意されているのも、女性には嬉しいポイントです。</p><p>店内や水回りも綺麗で、女性専用席やゆったりとくつろげるフラットシートもあります。</p><p>女性同士で仲良くなりやすい雰囲気があり、女友達を作りたい方にもおすすめです。</p><p>大阪でお洒落な空間や清潔感、女性向けサービスを重視してハプバーを探しているなら、ROSEはぜひ候補に入れていただきたいお店です。</p></div></details></section><details class="v3-shop-info" id="rank-2-rose-minami-rose"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section"><h4 class="shop-section-heading">基本情報</h4><dl class="facts"><div><dt>店名</dt><dd>ROSE</dd></div><div><dt>所在地</dt><dd>大阪市中央区島之内2丁目14-23付近<small class="address-note">付近に到着後、店舗へ電話し、案内を受けます。</small></dd></div><div><dt>最寄り駅</dt><dd>長堀橋駅・日本橋駅・心斎橋駅・難波駅</dd></div><div><dt>営業時間</dt><dd>13:00〜翌5:00</dd></div><div><dt>電話番号</dt><dd><a href="tel:08044892233">080-4489-2233</a></dd></div><div><dt>入店条件</dt><dd>男女とも45歳まで</dd></div></dl></section><section class="shop-section">
+<h4 class="shop-section-heading">ROSEの料金・営業時間</h4>
+<h5>
+          入会金（初来店時のみ）
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              単独男性
+             </th>
+<th>
+              単独女性
+             </th>
+<th>
+              カップル
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+              10,000円
+             </td>
+<td>
+              0円
+             </td>
+<td>
+              5,000円
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<h5>
+          営業時間と部の区分
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              時間帯
+             </th>
+<th>
+              営業時間
+             </th>
+<th>
+              入場の注意
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              昼の部（1部）
+             </th>
+<td>13:00〜19:00</td>
+<td>16:20以降の入場は夕の部扱い</td>
+</tr>
+<tr>
+<th>
+              夕の部（1.5部）
+             </th>
+<td>16:30〜23:30</td>
+<td>19:00以降の入場は夜の部扱い</td>
+</tr>
+<tr>
+<th>
+              夜の部（2部）
+             </th>
+<td>19:00〜翌5:00</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h5>
+          時間帯別の入場料
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              時間帯
+             </th>
+<th>
+              単独男性
+             </th>
+<th>
+              単独女性
+             </th>
+<th>
+              カップル
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              昼の部
+             </th>
+<td>
+              6,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              4,000円
+             </td>
+</tr>
+<tr>
+<th>
+              夕の部
+             </th>
+<td>
+              7,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              5,000円
+             </td>
+</tr>
+<tr>
+<th>
+              夜の部
+             </th>
+<td>
+              8,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              6,000円
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="shop-detail-note extra-fee-note">金・土・祝前日の夕の部・夜の部は、単独男性・カップル各＋2,000円（単独女性は追加料金なし）。昼の部から夜の部への延長は夜の部入場料から2,000円引き、飲み放題料金は別途必要です。夕の部から夜の部への延長は飲み放題込みで5,000円です。</p><div class="price-note">
+<strong>
+           来店予告割引
+          </strong>
+<p>
+           各時間帯の入場料は、来店予告で1,000円引きとなります。単独女性は割引適用で0円です。
+          </p>
+</div>
+<h5>
+          飲み放題料金・アルコール
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              区分
+             </th>
+<th>
+              飲み放題料金
+             </th>
+<th>
+              アルコール
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              単独男性
+             </th>
+<td>
+              1,000円
+             </td>
+<td>
+              1杯500円の追加料金
+             </td>
+</tr>
+<tr>
+<th>
+              単独女性
+             </th>
+<td>
+              0円
+             </td>
+<td>
+              飲み放題に含む
+             </td>
+</tr>
+<tr>
+<th>
+              カップル
+             </th>
+<td>
+              1,000円
+             </td>
+<td>
+              男性のみ1杯500円／女性は飲み放題
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<details class="sim-toggle">
+<summary>
+           料金シミュレーションを表示する
+          </summary>
+<div class="price-note">
+<div class="simulation-case">
+<p class="simulation-heading">
+             ① 新規の単独男性が水曜日（平日）の夕の部を利用する場合
+            </p>
+<p class="simulation-condition">
+             来店予告あり・アルコールなし
+            </p>
+<div class="simulation-breakdown">
+<p>
+              入会金：10,000円
+             </p>
+<p>
+              入場料（割引後）：6,000円
+             </p>
+<p>
+              ソフトドリンク飲み放題：1,000円
+             </p>
+</div>
+<p class="simulation-total">
+             合計：
+             <strong>
+              17,000円
+             </strong>
+</p>
+</div>
+<div class="simulation-case">
+<p class="simulation-heading">
+             ② 会員(2回目以降来店)の単独男性が土曜日の夜の部を利用する場合
+            </p>
+<p class="simulation-condition">
+             来店予告あり・アルコール2杯注文
+            </p>
+<div class="simulation-breakdown">
+<p>
+              入会金：なし
+             </p>
+<p>
+              入場料（割引後）：7,000円
+             </p>
+<p>
+              休日料金：2,000円
+             </p>
+<p>
+              ソフトドリンク飲み放題：1,000円
+             </p>
+<p>
+              アルコール2杯：1,000円
+             </p>
+</div>
+<p class="simulation-total">
+             合計：
+             <strong>
+              11,000円
+             </strong>
+</p>
+</div>
+<p class="simulation-disclaimer">
+            ※上記は記載条件で利用した場合の料金目安です。
+    実際の料金はキャンペーン等によって異なる場合があります。
+           </p>
+</div>
+</details>
+</section></div></details><div class="shop-actions"><a class="official-button" href="https://clubrose.jp/" rel="noopener noreferrer" target="_blank">ROSE公式サイトを見る ↗</a><a class="sub-link" href="https://clubrose.jp/charge?lang=ja" rel="noopener noreferrer" target="_blank">公式サイトで最新の料金を確認 ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="3" id="rank-2-second-namba"><div class="shop-photo-placeholder"><img alt="セカンド難波の店舗写真" loading="lazy" onerror="this.hidden=true" src="image/second-namba.jpg"/><span>店舗写真 05</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-bronze"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 3位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">Second難波<span class="shop-heading-keyword">谷町九丁目のハプニングバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>カウンターに椅子がなく、一人になりにくい環境</li><li>オーナーが優しく、気軽に相談できる</li><li>コスプレの種類が充実</li><li>店内に清潔感がある</li><li>使い捨てショーツを完備</li><li>女性客が親しみやすく、女性同士で仲良くなりやすい</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>Second難波（セカンドナンバ）は、オーナーの優しさとアットホームな雰囲気が印象的な、大阪のハプニングバーです。</p><p>女性スタッフも在籍しており、女性のお客様も気さくな方が多いため、女性一人でも馴染みやすいお店だと思います。</p><p>店内には清潔感があり、使い捨てショーツなどの女性向けアメニティや、さまざまなコスプレも用意されています。</p><p>壁にはコスプレ写真が飾られているので、実際に着用したときのイメージがしやすく、衣装選びの参考にもなります。</p><p>個人的には、ゼブラ柄のカウンターがとても可愛くて印象的でした（笑）。</p><p>賑やかすぎるお店が苦手な女性や、ゆっくりと会話を楽しみながら過ごしたい女性には、ぜひ一度足を運んでいただきたいハプバーです。</p></div></details></section><details class="v3-shop-info" id="rank-2-second-namba-minami-second-namba"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section"><h4 class="shop-section-heading">基本情報</h4><dl class="facts"><div><dt>店名</dt><dd>セカンド難波</dd></div><div><dt>所在地</dt><dd>大阪市中央区谷町9丁目付近<small class="address-note">谷町九丁目駅に到着後、店舗へ電話し、案内を受けます。</small></dd></div><div><dt>最寄り駅</dt><dd>谷町九丁目駅 2番出口から徒歩約1〜2分</dd></div><div><dt>営業時間</dt><dd>水・木・日 13:00〜23:00／金・土 13:00〜翌5:00</dd></div><div><dt>定休日</dt><dd>月曜日・火曜日</dd></div><div><dt>電話番号</dt><dd>070-9092-3634</dd></div></dl></section><section class="shop-section"><h4 class="shop-section-heading">セカンド難波の料金・営業時間</h4><h5>入会金（初来店時のみ）</h5>
+<div class="price-table-wrap"><table class="price-table"><thead><tr><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><td>5,000円</td><td>無料</td><td>6,000円</td></tr></tbody></table></div>
+<h5>曜日・時間帯別の入場料</h5>
+<div class="price-table-wrap second-entry-scroll"><table class="price-table">
+<thead><tr><th>曜日・時間帯</th><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead>
+<tbody>
+<tr><td>水・木・日<br/>13:00〜23:00</td><td>10,000円</td><td>無料※</td><td>10,000円</td></tr>
+<tr><td>金・土・祝前日<br/>1部（13:00〜19:00）</td><td>10,000円</td><td>無料※</td><td>10,000円</td></tr>
+<tr><td>金・土・祝前日<br/>2部（19:00以降）</td><td>12,000円</td><td>無料※</td><td>12,000円</td></tr>
+</tbody>
+</table></div><p class="shop-detail-note">※単独女性は事前の掲示板投稿で無料、投稿なしの場合は1,000円。男性・カップルは来店予告投稿で上記料金から1,000円引き。1部から2部への延長は5,000円。各料金に飲み放題を含みます。最新の適用条件は公式サイトをご確認ください。</p></section></div></details><div class="shop-actions"><a class="official-button" href="https://www.secondoasis.net/" rel="noopener noreferrer" target="_blank">セカンド難波公式サイトを見る ↗</a><a class="sub-link" href="https://www.secondoasis.net/%E6%96%99%E9%87%91%E6%A1%88%E5%86%85" rel="noopener noreferrer" target="_blank">公式サイトで最新の料金を確認 ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="4" id="rank-2-secret"><div class="shop-photo-placeholder"><img alt="SECRETの店舗写真（追加予定）" loading="lazy" onerror="this.hidden=true" src="image/secret.jpg"/><span>店舗写真（準備中）</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-rose"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 4位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">SECRET（シークレット）<span class="shop-heading-keyword">心斎橋のゴシック調のハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>店内全体に清潔感がある</li><li>トイレが綺麗</li><li>女性スタッフが在籍している</li><li>コスプレを完備</li><li>しっとりとした落ち着きのある雰囲気</li><li>お洒落で洗練された店内</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>シークレットは、大阪のハプニングバーの中でも、ゴシック調のお洒落な内装が印象的なお店です。</p><p>店内は清潔感があり、日常とは少し違った特別な空間で、ゆっくりと過ごすことができます。</p><p>昔から美男美女が多いと噂されているお店で、個人的にも綺麗な女性が多い印象があります。</p><p>女性スタッフが在籍しているほか、コスプレも用意されており、女性ならではの楽しみ方ができるのも魅力の一つです。</p><p>エレベーターがないため、お店に辿り着くまでに長い階段を上らなければなりませんが、ちょっとした運動には良いかもしれません（笑）。</p><p>また、梅田にはディアーズという姉妹店もありますので、それぞれのお店の雰囲気を楽しんでみるのもおすすめです。</p><p>大阪でお洒落な内装や清潔感、落ち着いた雰囲気を重視してハプバーを選びたい女性には、ぜひ一度遊びに行っていただきたいお店です。</p></div></details></section><details class="v3-shop-info" id="rank-2-secret-minami-secret"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section"><h4 class="shop-section-heading">基本情報</h4><dl class="facts">
+<div><dt>店名</dt><dd>SECRET（シークレット）</dd></div>
+<div><dt>所在地</dt><dd>大阪市中央区東心斎橋1丁目16-17付近<small class="address-note">店舗の正確な場所は非公開。ファミリーマート（ヨーロッパ通り店）付近から電話で案内を受けます。</small></dd></div>
+<div><dt>電話番号</dt><dd><a href="tel:08061904114">080-6190-4114</a></dd></div>
+<div><dt>営業時間</dt><dd>水・木：18:00〜24:00<br/>金・祝前日：18:00〜翌5:00<br/>土：13:00〜18:30／18:00〜24:00／23:30〜翌5:00<br/>日：13:00〜18:30／18:00〜24:00</dd></div>
+<div><dt>定休日</dt><dd>月曜・火曜（祝日・特別営業等は公式サイトで確認）</dd></div>
+<div><dt>入店条件</dt><dd>20歳以上60歳未満。泥酔状態での入店不可。その他、店舗規約に基づく審査あり。</dd></div>
+</dl><p class="shop-detail-note">※公式サイト内には営業時間の異なる記載があります。上記は時間帯別の営業時間表を基準に、夜の部を18:00開始として掲載しています。来店前に最新情報をご確認ください。</p></section><section class="shop-section"><h4 class="shop-section-heading">料金・利用案内</h4>
+<h5>入会金（初回のみ）</h5><div class="price-table-wrap"><table class="price-table"><thead><tr><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><td>6,000円</td><td>無料</td><td>6,000円</td></tr></tbody></table></div>
+<h5>時間帯別の入店料</h5><div class="price-table-wrap"><table class="price-table"><thead><tr><th>時間帯</th><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><th>昼の部</th><td>6,000円</td><td>0円</td><td>6,000円</td></tr><tr><th>夜の部</th><td>8,000円</td><td>0円</td><td>8,000円</td></tr><tr><th>深夜の部</th><td>6,000円</td><td>0円</td><td>6,000円</td></tr></tbody></table></div>
+<p class="shop-detail-note">上記入店料にはソフトドリンク・アルコールの飲み放題が含まれます（一部ドリンクは有料）。夜の部への延長は＋5,000円、深夜の部への延長は＋3,000円。金・土・祝前日および長期休暇期間は週末料金として＋1,000円。来店予告掲示板への書き込みがない場合も＋1,000円です。</p>
+<p class="shop-detail-note">※営業時間や料金は変更される場合があります。詳細は公式サイトでご確認ください。</p>
+</section></div></details><div class="shop-actions"><a class="official-button" href="https://secret-club.net/" rel="noopener noreferrer" target="_blank">SECRET公式サイトを見る <span aria-hidden="true">↗</span></a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="5" id="rank-kuroneko"><div class="shop-photo-placeholder"><img alt="くろねこの店舗写真" loading="lazy" onerror="this.hidden=true" src="image/kuroneko.jpg"/><span>店舗写真 04</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-rose"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 5位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">くろねこ<span class="shop-heading-keyword">心斎橋のダーツ・カラオケがあるハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>トイレが綺麗で清潔感がある</li><li>ReFa（リファ）などのヘアドライヤーを完備</li><li>女性向けのアメニティが豊富</li><li>ゆったりとくつろげるフラットシート席がある</li><li>コスプレを完備</li><li>女性スタッフが在籍している</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>くろねこは、大阪のハプニングバーの中でも比較的新しいお店で、店内の清潔感や女性向けの設備が魅力的なハプバーです。</p><p>シャワー室が2室、トイレが2つあり、水回りも綺麗です。ReFa（リファ）のドライヤーや女性向けのアメニティも用意されており、女性目線での配慮を感じられます。</p><p>コスプレも用意されているほか、ゆったりとくつろげるフラットシートもあるので、自分のペースで過ごしやすいお店だと思います。</p><p>また、女性スタッフが在籍しているのも嬉しいポイントです。</p><p>年齢制限が50歳までということもあり、比較的若い男女が多く集まっている印象です。</p><p>カラオケやシーシャ、ダーツなどの娯楽設備も充実しているため、ハプニングだけでなく、会話やお酒を楽しみながら過ごすこともできます。</p><p>大阪で清潔感のあるハプバーを探している女性や、比較的若い年齢層のお客様と交流を楽しみたい女性には、ぜひ一度遊びに行っていただきたいお店です。</p></div></details></section><details class="v3-shop-info" id="minami-kuroneko"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section"><h4 class="shop-section-heading">基本情報</h4>
 <dl class="facts"><div><dt>店名</dt><dd>くろねこ</dd></div><div><dt>所在地</dt><dd>大阪市中央区東心斎橋2-5-15付近<small class="address-note">付近に到着後、店舗へ電話し、案内を受けます。</small></dd></div><div><dt>最寄り駅</dt><dd>心斎橋駅・難波駅・長堀橋駅</dd></div><div><dt>営業時間</dt><dd>11:00〜翌5:00</dd></div><div><dt>電話番号</dt><dd><a href="tel:07089599615">070-8959-9615</a></dd></div><div><dt>入店条件</dt><dd>20歳以上50歳未満</dd></div></dl>
 </section><section class="shop-section"><h4 class="shop-section-heading">くろねこの料金・営業時間</h4><h5>入会金（初回のみ）</h5><div class="price-table-wrap"><table class="price-table"><thead><tr><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><td>8,000円</td><td>無料</td><td>6,000円</td></tr></tbody></table></div><h5>1部（11:00〜18:00）の入場料</h5><div class="price-table-wrap"><table class="price-table"><thead><tr><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><td>4,000円</td><td>無料</td><td>5,000円</td></tr></tbody></table></div><h5>2部（16:00〜24:00）・3部（19:00〜翌5:00）の入場料</h5><div class="price-table-wrap"><table class="price-table"><thead><tr><th>区分・時間</th><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><td>平日（月〜木）2部（16:00〜24:00）</td><td>7,000円</td><td>無料</td><td>5,000円</td></tr><tr><td>平日（月〜木）3部（19:00〜翌5:00）</td><td>8,000円</td><td>無料</td><td>6,000円</td></tr><tr><td>金土日・祝前日 2部（16:00〜24:00）</td><td>10,000円</td><td>無料</td><td>8,000円</td></tr><tr><td>金土日・祝前日 3部（19:00〜翌5:00）</td><td>11,000円</td><td>無料</td><td>9,000円</td></tr></tbody></table></div><h5>延長料金</h5><div class="price-table-wrap"><table class="price-table"><thead><tr><th>延長区分</th><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><td>1部→夜の部（平日）</td><td>5,000円</td><td>無料</td><td>3,000円</td></tr><tr><td>1部→夜の部（休日）</td><td>8,000円</td><td>無料</td><td>6,000円</td></tr><tr><td>2部→3部（平日）</td><td>4,000円</td><td>無料</td><td>3,000円</td></tr><tr><td>2部→3部（休日）</td><td>5,000円</td><td>無料</td><td>4,000円</td></tr></tbody></table></div><p class="shop-detail-note">料金はキャンペーン等により変更される場合があります。最新情報は公式サイトをご確認ください。</p><details class="sim-toggle"><summary>料金シミュレーションを表示する</summary><div class="price-note"><div class="simulation-case"><p class="simulation-heading">① 新規の単独男性が平日（月〜木）17時に2部へ入店する場合</p><p class="simulation-condition">2部（16:00〜24:00）・延長なし</p><div class="simulation-breakdown"><p>入会金：8,000円</p><p>2部入場料（平日）：7,000円</p></div><p class="simulation-total">合計： <strong>15,000円</strong></p></div><div class="simulation-case"><p class="simulation-heading">② 会員の単独男性が土曜日20時に3部へ入店する場合</p><p class="simulation-condition">3部（19:00〜翌5:00）・延長なし</p><div class="simulation-breakdown"><p>入会金：なし</p><p>3部入場料（金土日・祝前日）：11,000円</p></div><p class="simulation-total">合計： <strong>11,000円</strong></p></div><p class="simulation-disclaimer">※上記は掲載の基本料金による計算例です。飲食代・追加サービス料金は含めていません。最新の適用条件は公式サイトでご確認ください。</p></div></details></section></div></details><div class="shop-actions">
 <a class="official-button" href="https://www.kuroneko.site/" rel="noopener noreferrer" target="_blank">くろねこの公式サイトを見る ↗</a>
 <a class="back-to-list" href="#contents">↑ 目次に戻る</a>
-</div></article></div></div></div></section><section class="section" id="minami-ranking"><div class="container"><div class="section-heading"><div aria-hidden="true" class="editorial-mark"><span>MINAMI RANKING</span></div><h2>難波・心斎橋（ミナミ）エリア総合ランキング</h2><div aria-hidden="true" class="editorial-divider"></div><div class="v3-intro"><p>先ほどは初心者向け・女性向けのハプバーをご紹介しましたが、続いては大阪・ミナミエリアのハプニングバーを総合的に評価し、ランキング形式でご紹介します。</p><p>大阪は全国でもハプニングバーの店舗数が多く、中でもミナミは多くの店舗が集まるエリアです。</p><p>店舗数が多いエリアのメリットは、最初に訪れたお店が自分に合わなかった場合でも、気軽に別のお店へ足を運べることです。</p><p>実際に複数のハプバーをハシゴして楽しむ方もいらっしゃいます。</p><p>ぜひ当サイトのランキングを参考に、自分に合ったハプニングバーを見つけてみてください。</p></div></div><div class="night-guide"><div class="shop-cards"><article class="shop-card" data-editorial-rank="1" id="rank-3-madonna"><div aria-label="Madonna 店内写真" class="madonna-gallery" role="region"><div class="gallery-frame"><div aria-label="左右にスクロールして写真を切り替え" class="gallery-track" tabindex="0"><div class="madonna-photo"><img alt="Madonna 店内写真 1" loading="lazy" onerror="this.hidden=true" src="image/madonna1.jpg"/><span>Madonna 1</span></div><div class="madonna-photo"><img alt="Madonna 店内写真 2" loading="lazy" onerror="this.hidden=true" src="image/madonna2.jpg"/><span>Madonna 2</span></div><div class="madonna-photo"><img alt="Madonna 店内写真 3" loading="lazy" onerror="this.hidden=true" src="image/madonna3.jpg"/><span>Madonna 3</span></div></div><button aria-label="前の写真" class="gallery-arrow prev" type="button">❮</button><button aria-label="次の写真" class="gallery-arrow next" type="button">❯</button></div><div class="gallery-dots"><button aria-current="true" aria-label="写真1を表示" type="button"></button><button aria-current="false" aria-label="写真2を表示" type="button"></button><button aria-current="false" aria-label="写真3を表示" type="button"></button></div><p aria-live="polite" class="gallery-caption">1 / 3　左右にスライドして店内を見る</p></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-gold"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 1位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">Madonna（マドンナ）<span class="shop-heading-keyword">大阪・心斎橋の初心者向けハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>来店者数 大阪No.1（某サイトの集計による）</li><li>女性来店者数 大阪No.1（某サイトの集計による）</li><li>大阪を代表するハプニングバーとして知名度が高い</li><li>広々としたお洒落な店内で、開放感がある</li><li>店内全体に清潔感があり、水回りも綺麗</li><li>ダーツ・カラオケなどの娯楽設備が充実</li><li>混雑時を除き、シーシャも楽しめる</li><li>コスプレやアメニティの充実度が高い</li><li>定期的に開催されるイベントの種類が豊富</li><li>マスターやスタッフの接客・サポートが充実</li><li>初心者から経験者まで幅広い客層が楽しめる</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>結論から言うと、大阪のハプニングバーの中で、個人的に最もおすすめしたいお店がMadonna（マドンナ）です。</p><p>私自身も何度も足を運んでいる、大好きなハプバーの一つです。全国各地のハプバーに足を運ぶ中でも、大阪のハプバーといえばMadonnaという声をよく耳にします。</p><p>広々とした店内にはお洒落な家具が揃い、内装や清潔感にもこだわりを感じます。ルームは6部屋、シャワー室は3室と、設備面も充実しています。</p><p>ダーツ、カラオケ、シーシャ、Nintendo Switchなどの娯楽設備に加え、コスプレの種類も豊富で、さまざまな楽しみ方ができるお店です。</p><p>集客力、知名度、スタッフの接客、店内設備、清潔感、イベントの充実度など、総合的な満足度が非常に高いと感じています。</p><p>初心者から経験者まで幅広く楽しめる、大阪を代表するハプニングバーの一つだと思います。</p><p>イベントも毎日開催されているので、来店前には公式ホームページをチェックしてみてください！</p></div></details></section><div class="shop-actions"><a class="back-to-list v3-detail-link" href="#minami-madonna">基本情報・料金・営業時間を見る ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="2" id="rank-3-rose"><div class="shop-photo-placeholder"><img alt="ROSEの店舗画像" loading="lazy" onerror="this.hidden=true" src="image/rose.jpg"/><span>店舗写真（準備中）</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-silver"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 2位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">ROSE（ローズ）<span class="shop-heading-keyword">大阪最大級のハプニングバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>男女ともに来店者が多く、活気のある店内</li><li>さまざまなコンセプトの座席があり、気分に合わせて楽しめる</li><li>お客様同士の交流が盛んで、出会いのきっかけが多い</li><li>女性は入会金・入場料・ドリンクすべて無料</li><li>ダーツやカラオケなどの娯楽設備が充実</li><li>コスプレやアメニティの種類が豊富</li><li>女性専用エリアがあり、ゆっくり休憩できる</li><li>スタッフの接客やサポートが丁寧</li><li>アットホームな雰囲気で居心地が良い</li><li>初心者から経験者まで楽しみやすい環境</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>ROSE（ローズ）は、大阪最大級の広さを誇るハプニングバーです。</p><p>店内にはさまざまなコンセプトの席が用意されており、二人でゆっくり話せるフラットシートや、みんなでワイワイ楽しめるお洒落なソファ席など、その日の気分に合わせた楽しみ方ができます。</p><p>シーシャやカラオケなどを取り入れるなど、大阪のハプバー業界に新しい風を吹き込んでいるお店だと感じます。</p><p>イベントも充実しており、豪華景品が当たるイベントやお寿司が食べられるイベント、日本酒を楽しめるイベントなど、何度来店しても飽きにくい工夫がされています。</p><p>男女ともに来店者が多く、スタッフの接客や店内の清潔感、設備の充実度も魅力です。</p><p>ハプニングだけでなく、会話・お酒・イベント・娯楽など、さまざまな楽しみ方ができるのがROSEの最大の魅力だと思います。</p><p>大阪・ミナミでエンターテインメント性の高いハプバーを探している方は、ぜひ一度遊びに行ってみてください！</p></div></details></section><div class="shop-actions"><a class="back-to-list v3-detail-link" href="#minami-rose">基本情報・料金・営業時間を見る ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="3" id="rank-3-gently"><div class="shop-photo-placeholder"><img alt="GENTLYの店舗写真" loading="lazy" onerror="this.hidden=true" src="image/gently.jpg"/><span>店舗写真 03</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-bronze"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 3位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">GENTLY（ジェントリー）<span class="shop-heading-keyword">35歳以上の男性が集まるハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>男性35歳以上・女性20歳以上という明確な年齢コンセプト</li><li>大人ならではの落ち着いた雰囲気</li><li>幅広い年齢層の女性が来店</li><li>清潔感があり、居心地の良い店内</li><li>コンパクトな店内で、お客様同士の交流が生まれやすい</li><li>ハプバー経験豊富なマスターによる丁寧な接客</li><li>常連客も親しみやすく、アットホームな雰囲気</li><li>年齢を気にせず楽しみやすい環境</li><li>賑やかさよりも、ゆっくりとした交流を楽しみたい方におすすめ</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>GENTLY（ジェントリー）は、「大人の男性が集う」をコンセプトに、男性の入店を35歳以上に限定した、大阪では珍しいハプニングバーです。</p><p>女性は20歳から入店できるため、若い女性から既婚女性まで、幅広い年齢層の方が来店されています。</p><p>店内は綺麗で清潔感があり、大人ならではの落ち着いた雰囲気と居心地の良さが魅力です。</p><p>また、マスターは女性用風俗での経験があり、ハプバーでも人気の単独男性だったことから、知識や経験が豊富なのも特徴です。ハプバーの楽しみ方など、さまざまな相談ができるのもGENTLYならではの魅力だと思います。</p><p>若い男女が集まる賑やかなハプバーとは異なり、明確な年齢コンセプトがあることで、自分の好みに合ったお店を選びやすいのも評価できるポイントです。</p><p>大阪・ミナミで落ち着いた年齢層のハプバーを探している方や、大人の空間でゆっくりと交流を楽しみたい方は、ぜひ一度遊びに行ってみてください！</p></div></details></section><div class="shop-actions"><a class="back-to-list v3-detail-link" href="#minami-gently">基本情報・料金・営業時間を見る ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="4" id="rank-3-second-namba"><div class="shop-photo-placeholder"><img alt="セカンド難波の店舗写真" loading="lazy" onerror="this.hidden=true" src="image/second-namba.jpg"/><span>店舗写真 05</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-rose"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 4位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">Second難波<span class="shop-heading-keyword">谷町九丁目のハプニングバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>谷町九丁目駅近くでアクセスが良い</li><li>昔ながらのハプバーの雰囲気を楽しめる</li><li>広すぎず狭すぎない、ちょうど良い店内の広さ</li><li>男女両方のスタッフが在籍</li><li>長年通っている常連客が多く、客層が親しみやすい</li><li>お客様同士の交流が生まれやすい店内構造</li><li>オーナーやスタッフの接客が丁寧</li><li>コスプレやアメニティも充実</li><li>店内に清潔感があり、居心地が良い</li><li>初心者から経験者まで楽しみやすい</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>Second難波（セカンドナンバ）は、もともと難波にあったお店ですが、移転し、現在は大阪・谷町九丁目で営業しているハプニングバーです。</p><p>難波からも比較的近く、谷町九丁目駅からアクセスしやすい立地も魅力の一つです。</p><p>店内は広すぎず狭すぎず、昔ながらのハプバーらしい内装や雰囲気があり、非日常的な気分を味わうことができます。</p><p>男女両方のスタッフが在籍しており、オーナーの人柄や常連さんの親しみやすさも、このお店の魅力だと思います。</p><p>大型店舗とはまた違った良さがあり、お客様同士の距離が近く、自然な交流を楽しめるのがSecond難波の特徴です。</p><p>大阪で昔ながらのハプニングバー文化を味わいたい方や、混雑を避けて自分のペースで楽しみたい方には、ぜひおすすめしたいお店です。</p></div></details></section><div class="shop-actions"><a class="back-to-list v3-detail-link" href="#minami-second-namba">基本情報・料金・営業時間を見る ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="5" id="rank-red-dragon"><div class="shop-photo-placeholder"><img alt="RED DRAGON 本店の店舗写真（追加予定）" loading="lazy" onerror="this.hidden=true" src="image/red-dragon.jpg"/><span>店舗写真（準備中）</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-rose"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 5位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">RED DRAGON 本店<span class="shop-heading-keyword">大阪・心斎橋の24時間営業ハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>24時間営業で、時間を気にせず来店できる</li><li>ハプバー営業だけでなく、猥談営業も行っている</li><li>店内が3つのフロアに分かれている</li><li>フロアごとに異なる雰囲気を楽しめる</li><li>個性豊かで面白いスタッフが多い</li><li>お酒好きなお客様が多く、飲みながら交流を楽しめる</li><li>深夜や早朝でも利用しやすい</li><li>一般的なハプバーとは異なる独自の営業スタイル</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>レッドドラゴンは、大阪では珍しい24時間営業のハプバー（ハプニングバー）で、深夜や早朝など、時間帯を気にせず遊びに行けるのが魅力のお店です。</p><p>大阪では珍しい3階建てのハプバーで、1階はバースペース、2階はボックススペース、3階はハプニングスペースと、フロアごとに楽しめる空間が分かれています。</p><p>スタッフは明るく面白い方が多い印象です。しっとりと落ち着いた雰囲気よりも、みんなでワイワイ盛り上がるのが好きな方には、レッドドラゴンがおすすめです。</p><p>また、オーナーさんはあまりお店に出ていませんが、話し好きでとても面白い方なので、ぜひ一度会ってみてほしいです。</p><p>ただ、なかなかのレア出勤なので、会えたらラッキーかもしれません（笑）。ぜひ会えるまで通ってみてください！</p><p>時間を気にせず遊びたい方や、賑やかな雰囲気を楽しみたい方には、ぜひ一度足を運んでいただきたいハプバーです。</p></div></details></section><details class="v3-shop-info" id="minami-red-dragon"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section"><h4 class="shop-section-heading">基本情報</h4><dl class="facts"><div><dt>店名</dt><dd>RED DRAGON 本店</dd></div><div><dt>所在地</dt><dd>大阪市中央区心斎橋筋2丁目3-32付近（来店時の目印・店舗所在地は要確認）</dd></div><div><dt>最寄り駅</dt><dd>心斎橋駅・なんば駅</dd></div><div><dt>営業時間</dt><dd>1部 11:00〜19:30／2部 19:30〜翌5:00／3部 翌2:00〜11:00</dd></div><div><dt>電話番号</dt><dd><a href="tel:0664848827">06-6484-8827</a></dd></div></dl><p class="shop-detail-note">20歳以上が対象。来店前に店舗へ電話して詳細をご確認ください。</p></section><section class="shop-section esz-info"><h4 class="shop-section-heading">料金・利用案内</h4><h5>入会金（初回のみ）</h5><div class="esz-table-wrap"><table class="esz-table"><thead><tr><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><td>5,000円</td><td>無料</td><td>5,000円</td></tr></tbody></table></div><h5>時間帯別の入場料</h5><div class="esz-table-wrap"><table class="esz-table esz-time-table"><thead><tr><th>時間帯</th><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><th scope="row">1部<small>11:00〜19:30</small></th><td>5,000円</td><td>0円</td><td>5,000円</td></tr><tr><th scope="row">2部<small>19:30〜翌5:00</small></th><td>7,000円</td><td>0円</td><td>7,000円</td></tr><tr><th scope="row">3部<small>翌2:00〜11:00</small></th><td>5,000円</td><td>0円</td><td>5,000円</td></tr></tbody></table></div><p class="shop-detail-note">カップル料金は2名分です。1部：男性4コイン・カップル8コイン、2部・3部：男性・カップル各4コイン。女性は飲み放題です。</p><p class="shop-detail-note">2部と3部が重なる深夜2:00〜5:00の適用料金や時間帯をまたぐ場合の扱いは、来店前に店舗へご確認ください。掲載金額の税区分も店舗へご確認ください。</p></section></div></details><div class="shop-actions"><a class="official-button" href="https://reddragon-osaka.com" rel="noopener noreferrer" target="_blank">RED DRAGON 本店の公式サイトを見る ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article></div></div></div></section><section class="section tinted" id="minami">
+</div></article></div></div></div></section><section class="section" id="minami-ranking"><div class="container"><div class="section-heading"><div aria-hidden="true" class="editorial-mark"><span>MINAMI RANKING</span></div><h2>難波・心斎橋（ミナミ）エリア総合ランキング</h2><div aria-hidden="true" class="editorial-divider"></div><div class="v3-intro"><p>先ほどは初心者向け・女性向けのハプバーをご紹介しましたが、続いては大阪・ミナミエリアのハプニングバーを総合的に評価し、ランキング形式でご紹介します。</p><p>大阪は全国でもハプニングバーの店舗数が多く、中でもミナミは多くの店舗が集まるエリアです。</p><p>店舗数が多いエリアのメリットは、最初に訪れたお店が自分に合わなかった場合でも、気軽に別のお店へ足を運べることです。</p><p>実際に複数のハプバーをハシゴして楽しむ方もいらっしゃいます。</p><p>ぜひ当サイトのランキングを参考に、自分に合ったハプニングバーを見つけてみてください。</p></div></div><div class="night-guide"><div class="shop-cards"><article class="shop-card" data-editorial-rank="1" id="rank-3-madonna"><div aria-label="Madonna 店内写真" class="madonna-gallery" role="region"><div class="gallery-frame"><div aria-label="左右にスクロールして写真を切り替え" class="gallery-track" tabindex="0"><div class="madonna-photo"><img alt="Madonna 店内写真 1" loading="lazy" onerror="this.hidden=true" src="image/madonna1.jpg"/><span>Madonna 1</span></div><div class="madonna-photo"><img alt="Madonna 店内写真 2" loading="lazy" onerror="this.hidden=true" src="image/madonna2.jpg"/><span>Madonna 2</span></div><div class="madonna-photo"><img alt="Madonna 店内写真 3" loading="lazy" onerror="this.hidden=true" src="image/madonna3.jpg"/><span>Madonna 3</span></div></div><button aria-label="前の写真" class="gallery-arrow prev" type="button">❮</button><button aria-label="次の写真" class="gallery-arrow next" type="button">❯</button></div><div class="gallery-dots"><button aria-current="true" aria-label="写真1を表示" type="button"></button><button aria-current="false" aria-label="写真2を表示" type="button"></button><button aria-current="false" aria-label="写真3を表示" type="button"></button></div><p aria-live="polite" class="gallery-caption">1 / 3　左右にスライドして店内を見る</p></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-gold"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 1位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">Madonna（マドンナ）<span class="shop-heading-keyword">大阪・心斎橋の初心者向けハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>来店者数 大阪No.1（某サイトの集計による）</li><li>女性来店者数 大阪No.1（某サイトの集計による）</li><li>大阪を代表するハプニングバーとして知名度が高い</li><li>広々としたお洒落な店内で、開放感がある</li><li>店内全体に清潔感があり、水回りも綺麗</li><li>ダーツ・カラオケなどの娯楽設備が充実</li><li>混雑時を除き、シーシャも楽しめる</li><li>コスプレやアメニティの充実度が高い</li><li>定期的に開催されるイベントの種類が豊富</li><li>マスターやスタッフの接客・サポートが充実</li><li>初心者から経験者まで幅広い客層が楽しめる</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>結論から言うと、大阪のハプニングバーの中で、個人的に最もおすすめしたいお店がMadonna（マドンナ）です。</p><p>私自身も何度も足を運んでいる、大好きなハプバーの一つです。全国各地のハプバーに足を運ぶ中でも、大阪のハプバーといえばMadonnaという声をよく耳にします。</p><p>広々とした店内にはお洒落な家具が揃い、内装や清潔感にもこだわりを感じます。ルームは6部屋、シャワー室は3室と、設備面も充実しています。</p><p>ダーツ、カラオケ、シーシャ、Nintendo Switchなどの娯楽設備に加え、コスプレの種類も豊富で、さまざまな楽しみ方ができるお店です。</p><p>集客力、知名度、スタッフの接客、店内設備、清潔感、イベントの充実度など、総合的な満足度が非常に高いと感じています。</p><p>初心者から経験者まで幅広く楽しめる、大阪を代表するハプニングバーの一つだと思います。</p><p>イベントも毎日開催されているので、来店前には公式ホームページをチェックしてみてください！</p></div></details></section><details class="v3-shop-info" id="rank-3-madonna-minami-madonna"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section" id="rank-3-madonna-madonna-info">
+<h4 class="shop-section-heading">
+          基本情報
+         </h4>
+<dl class="facts">
+<div>
+<dt>
+            店名
+           </dt>
+<dd>
+            Madonna（マドンナ）
+           </dd>
+</div>
+<div>
+<dt>
+            所在地
+           </dt>
+<dd>
+            大阪市中央区東心斎橋2丁目2-29付近
+            
+<small class="address-note">付近に到着後、店舗へ電話し、案内を受けます。</small></dd>
+</div>
+<div>
+<dt>
+            最寄り駅
+           </dt>
+<dd>
+            長堀橋駅・日本橋駅・心斎橋駅・難波駅
+           </dd>
+</div>
+<div>
+<dt>
+            営業時間
+           </dt>
+<dd>
+            13:00〜翌5:00
+           </dd>
+</div>
+<div>
+<dt>
+            電話番号
+           </dt>
+<dd>
+            090-6674-3344
+           </dd>
+</div>
+<div><dt>入店条件</dt><dd>男女とも45歳まで</dd></div>
+</dl>
+</section><section class="shop-section" id="rank-3-madonna-madonna-price">
+<h4 class="shop-section-heading">
+          Madonnaの料金・営業時間
+         </h4>
+<h5>
+          入会金（初来店時のみ）
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              単独男性
+             </th>
+<th>
+              単独女性
+             </th>
+<th>
+              カップル
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+              10,000円
+             </td>
+<td>
+              0円
+             </td>
+<td>
+              5,000円
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<h5>
+          営業時間と部の区分
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              時間帯
+             </th>
+<th>
+              営業時間
+             </th>
+<th>
+              入場の注意
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              昼の部（1部）
+             </th>
+<td>
+              13:00〜19:00
+             </td>
+<td>
+              16:20までの入場が昼の部扱い
+             </td>
+</tr>
+<tr>
+<th>
+              夕の部（1.5部）
+             </th>
+<td>
+              16:30〜23:30
+             </td>
+<td>
+              19:00以降の入場は夜の部扱い
+             </td>
+</tr>
+<tr>
+<th>
+              夜の部（2部）
+             </th>
+<td>
+              19:00〜翌5:00
+             </td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h5>
+          時間帯別の入場料
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              時間帯
+             </th>
+<th>
+              単独男性
+             </th>
+<th>
+              単独女性
+             </th>
+<th>
+              カップル
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              昼の部
+             </th>
+<td>
+              6,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              4,000円
+             </td>
+</tr>
+<tr>
+<th>
+              夕の部
+             </th>
+<td>
+              7,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              5,000円
+             </td>
+</tr>
+<tr>
+<th>
+              夜の部
+             </th>
+<td>
+              8,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              6,000円
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="shop-detail-note extra-fee-note">金・土・祝前日の夕の部・夜の部は、単独男性・カップル各＋2,000円（単独女性は追加料金なし）。昼の部から夜の部への延長は夜の部入場料から2,000円引き、飲み放題料金は別途必要です。夕の部から夜の部への延長は飲み放題込みで5,000円です。</p><div class="price-note">
+<strong>
+           来店予告割引
+          </strong>
+<p>
+           各時間帯の入場料は、来店予告で1,000円引きとなります。単独女性は割引適用で0円です。
+          </p>
+</div>
+<h5>
+          飲み放題料金・アルコール
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              区分
+             </th>
+<th>
+              飲み放題料金
+             </th>
+<th>
+              アルコール
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              単独男性
+             </th>
+<td>
+              1,000円
+             </td>
+<td>
+              1杯500円の追加料金
+             </td>
+</tr>
+<tr>
+<th>
+              単独女性
+             </th>
+<td>
+              0円
+             </td>
+<td>
+              飲み放題に含む
+             </td>
+</tr>
+<tr>
+<th>
+              カップル
+             </th>
+<td>
+              1,000円
+             </td>
+<td>
+              男性のみ1杯500円／女性は飲み放題
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<details class="sim-toggle">
+<summary>
+           料金シミュレーションを表示する
+          </summary>
+<div class="price-note">
+<h4 class="simulation-title">
+            料金シミュレーション
+           </h4>
+<div class="simulation-case">
+<p class="simulation-heading">
+             ① 新規の単独男性が水曜日（平日）の夕の部を利用する場合
+            </p>
+<p class="simulation-condition">
+             来店予告あり・アルコールなし
+            </p>
+<div class="simulation-breakdown">
+<p>
+              入会金：10,000円
+             </p>
+<p>
+              入場料（割引後）：6,000円
+             </p>
+<p>
+              ソフトドリンク飲み放題：1,000円
+             </p>
+</div>
+<p class="simulation-total">
+             合計：
+             <strong>
+              17,000円
+             </strong>
+</p>
+</div>
+<div class="simulation-case">
+<p class="simulation-heading">
+             ② 会員(2回目以降来店)の単独男性が土曜日の夜の部を利用する場合
+            </p>
+<p class="simulation-condition">
+             来店予告あり・アルコール2杯注文
+            </p>
+<div class="simulation-breakdown">
+<p>
+              入会金：なし
+             </p>
+<p>
+              入場料（割引後）：7,000円
+             </p>
+<p>
+              休日料金：2,000円
+             </p>
+<p>
+              ソフトドリンク飲み放題：1,000円
+             </p>
+<p>
+              アルコール2杯：1,000円
+             </p>
+</div>
+<p class="simulation-total">
+             合計：
+             <strong>
+              11,000円
+             </strong>
+</p>
+</div>
+<p class="simulation-disclaimer">
+            ※上記は記載条件で利用した場合の料金目安です。
+    実際の料金はキャンペーン等によって異なる場合があります。
+           </p>
+</div>
+</details>
+</section></div></details><div class="shop-actions">
+<a class="official-button" href="https://club-madonna.jp/" rel="noopener noreferrer" target="_blank">
+           Madonna公式サイトを見る
+           <span aria-hidden="true">
+            ↗
+           </span>
+</a><a class="sub-link" href="https://www.club-madonna.jp/charge" rel="noopener noreferrer" target="_blank">公式サイトで最新の料金を確認 ↗</a>
+<a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="2" id="rank-3-rose"><div class="shop-photo-placeholder"><img alt="ROSEの店舗画像" loading="lazy" onerror="this.hidden=true" src="image/rose.jpg"/><span>店舗写真（準備中）</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-silver"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 2位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">ROSE（ローズ）<span class="shop-heading-keyword">大阪最大級のハプニングバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>男女ともに来店者が多く、活気のある店内</li><li>さまざまなコンセプトの座席があり、気分に合わせて楽しめる</li><li>お客様同士の交流が盛んで、出会いのきっかけが多い</li><li>女性は入会金・入場料・ドリンクすべて無料</li><li>ダーツやカラオケなどの娯楽設備が充実</li><li>コスプレやアメニティの種類が豊富</li><li>女性専用エリアがあり、ゆっくり休憩できる</li><li>スタッフの接客やサポートが丁寧</li><li>アットホームな雰囲気で居心地が良い</li><li>初心者から経験者まで楽しみやすい環境</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>ROSE（ローズ）は、大阪最大級の広さを誇るハプニングバーです。</p><p>店内にはさまざまなコンセプトの席が用意されており、二人でゆっくり話せるフラットシートや、みんなでワイワイ楽しめるお洒落なソファ席など、その日の気分に合わせた楽しみ方ができます。</p><p>シーシャやカラオケなどを取り入れるなど、大阪のハプバー業界に新しい風を吹き込んでいるお店だと感じます。</p><p>イベントも充実しており、豪華景品が当たるイベントやお寿司が食べられるイベント、日本酒を楽しめるイベントなど、何度来店しても飽きにくい工夫がされています。</p><p>男女ともに来店者が多く、スタッフの接客や店内の清潔感、設備の充実度も魅力です。</p><p>ハプニングだけでなく、会話・お酒・イベント・娯楽など、さまざまな楽しみ方ができるのがROSEの最大の魅力だと思います。</p><p>大阪・ミナミでエンターテインメント性の高いハプバーを探している方は、ぜひ一度遊びに行ってみてください！</p></div></details></section><details class="v3-shop-info" id="rank-3-rose-minami-rose"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section"><h4 class="shop-section-heading">基本情報</h4><dl class="facts"><div><dt>店名</dt><dd>ROSE</dd></div><div><dt>所在地</dt><dd>大阪市中央区島之内2丁目14-23付近<small class="address-note">付近に到着後、店舗へ電話し、案内を受けます。</small></dd></div><div><dt>最寄り駅</dt><dd>長堀橋駅・日本橋駅・心斎橋駅・難波駅</dd></div><div><dt>営業時間</dt><dd>13:00〜翌5:00</dd></div><div><dt>電話番号</dt><dd><a href="tel:08044892233">080-4489-2233</a></dd></div><div><dt>入店条件</dt><dd>男女とも45歳まで</dd></div></dl></section><section class="shop-section">
+<h4 class="shop-section-heading">ROSEの料金・営業時間</h4>
+<h5>
+          入会金（初来店時のみ）
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              単独男性
+             </th>
+<th>
+              単独女性
+             </th>
+<th>
+              カップル
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+              10,000円
+             </td>
+<td>
+              0円
+             </td>
+<td>
+              5,000円
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<h5>
+          営業時間と部の区分
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              時間帯
+             </th>
+<th>
+              営業時間
+             </th>
+<th>
+              入場の注意
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              昼の部（1部）
+             </th>
+<td>13:00〜19:00</td>
+<td>16:20以降の入場は夕の部扱い</td>
+</tr>
+<tr>
+<th>
+              夕の部（1.5部）
+             </th>
+<td>16:30〜23:30</td>
+<td>19:00以降の入場は夜の部扱い</td>
+</tr>
+<tr>
+<th>
+              夜の部（2部）
+             </th>
+<td>19:00〜翌5:00</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h5>
+          時間帯別の入場料
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              時間帯
+             </th>
+<th>
+              単独男性
+             </th>
+<th>
+              単独女性
+             </th>
+<th>
+              カップル
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              昼の部
+             </th>
+<td>
+              6,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              4,000円
+             </td>
+</tr>
+<tr>
+<th>
+              夕の部
+             </th>
+<td>
+              7,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              5,000円
+             </td>
+</tr>
+<tr>
+<th>
+              夜の部
+             </th>
+<td>
+              8,000円
+             </td>
+<td>
+              1,000円
+             </td>
+<td>
+              6,000円
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="shop-detail-note extra-fee-note">金・土・祝前日の夕の部・夜の部は、単独男性・カップル各＋2,000円（単独女性は追加料金なし）。昼の部から夜の部への延長は夜の部入場料から2,000円引き、飲み放題料金は別途必要です。夕の部から夜の部への延長は飲み放題込みで5,000円です。</p><div class="price-note">
+<strong>
+           来店予告割引
+          </strong>
+<p>
+           各時間帯の入場料は、来店予告で1,000円引きとなります。単独女性は割引適用で0円です。
+          </p>
+</div>
+<h5>
+          飲み放題料金・アルコール
+         </h5>
+<div class="price-table-wrap">
+<table class="price-table">
+<thead>
+<tr>
+<th>
+              区分
+             </th>
+<th>
+              飲み放題料金
+             </th>
+<th>
+              アルコール
+             </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
+              単独男性
+             </th>
+<td>
+              1,000円
+             </td>
+<td>
+              1杯500円の追加料金
+             </td>
+</tr>
+<tr>
+<th>
+              単独女性
+             </th>
+<td>
+              0円
+             </td>
+<td>
+              飲み放題に含む
+             </td>
+</tr>
+<tr>
+<th>
+              カップル
+             </th>
+<td>
+              1,000円
+             </td>
+<td>
+              男性のみ1杯500円／女性は飲み放題
+             </td>
+</tr>
+</tbody>
+</table>
+</div>
+<details class="sim-toggle">
+<summary>
+           料金シミュレーションを表示する
+          </summary>
+<div class="price-note">
+<div class="simulation-case">
+<p class="simulation-heading">
+             ① 新規の単独男性が水曜日（平日）の夕の部を利用する場合
+            </p>
+<p class="simulation-condition">
+             来店予告あり・アルコールなし
+            </p>
+<div class="simulation-breakdown">
+<p>
+              入会金：10,000円
+             </p>
+<p>
+              入場料（割引後）：6,000円
+             </p>
+<p>
+              ソフトドリンク飲み放題：1,000円
+             </p>
+</div>
+<p class="simulation-total">
+             合計：
+             <strong>
+              17,000円
+             </strong>
+</p>
+</div>
+<div class="simulation-case">
+<p class="simulation-heading">
+             ② 会員(2回目以降来店)の単独男性が土曜日の夜の部を利用する場合
+            </p>
+<p class="simulation-condition">
+             来店予告あり・アルコール2杯注文
+            </p>
+<div class="simulation-breakdown">
+<p>
+              入会金：なし
+             </p>
+<p>
+              入場料（割引後）：7,000円
+             </p>
+<p>
+              休日料金：2,000円
+             </p>
+<p>
+              ソフトドリンク飲み放題：1,000円
+             </p>
+<p>
+              アルコール2杯：1,000円
+             </p>
+</div>
+<p class="simulation-total">
+             合計：
+             <strong>
+              11,000円
+             </strong>
+</p>
+</div>
+<p class="simulation-disclaimer">
+            ※上記は記載条件で利用した場合の料金目安です。
+    実際の料金はキャンペーン等によって異なる場合があります。
+           </p>
+</div>
+</details>
+</section></div></details><div class="shop-actions"><a class="official-button" href="https://clubrose.jp/" rel="noopener noreferrer" target="_blank">ROSE公式サイトを見る ↗</a><a class="sub-link" href="https://clubrose.jp/charge?lang=ja" rel="noopener noreferrer" target="_blank">公式サイトで最新の料金を確認 ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="3" id="rank-3-gently"><div class="shop-photo-placeholder"><img alt="GENTLYの店舗写真" loading="lazy" onerror="this.hidden=true" src="image/gently.jpg"/><span>店舗写真 03</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-bronze"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 3位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">GENTLY（ジェントリー）<span class="shop-heading-keyword">35歳以上の男性が集まるハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>男性35歳以上・女性20歳以上という明確な年齢コンセプト</li><li>大人ならではの落ち着いた雰囲気</li><li>幅広い年齢層の女性が来店</li><li>清潔感があり、居心地の良い店内</li><li>コンパクトな店内で、お客様同士の交流が生まれやすい</li><li>ハプバー経験豊富なマスターによる丁寧な接客</li><li>常連客も親しみやすく、アットホームな雰囲気</li><li>年齢を気にせず楽しみやすい環境</li><li>賑やかさよりも、ゆっくりとした交流を楽しみたい方におすすめ</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>GENTLY（ジェントリー）は、「大人の男性が集う」をコンセプトに、男性の入店を35歳以上に限定した、大阪では珍しいハプニングバーです。</p><p>女性は20歳から入店できるため、若い女性から既婚女性まで、幅広い年齢層の方が来店されています。</p><p>店内は綺麗で清潔感があり、大人ならではの落ち着いた雰囲気と居心地の良さが魅力です。</p><p>また、マスターは女性用風俗での経験があり、ハプバーでも人気の単独男性だったことから、知識や経験が豊富なのも特徴です。ハプバーの楽しみ方など、さまざまな相談ができるのもGENTLYならではの魅力だと思います。</p><p>若い男女が集まる賑やかなハプバーとは異なり、明確な年齢コンセプトがあることで、自分の好みに合ったお店を選びやすいのも評価できるポイントです。</p><p>大阪・ミナミで落ち着いた年齢層のハプバーを探している方や、大人の空間でゆっくりと交流を楽しみたい方は、ぜひ一度遊びに行ってみてください！</p></div></details></section><details class="v3-shop-info" id="rank-3-gently-minami-gently"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section"><h4 class="shop-section-heading">基本情報</h4><dl class="facts"><div><dt>店名</dt><dd>GENTLY</dd></div><div><dt>所在地</dt><dd>大阪市中央区島之内1丁目13-3<small class="address-note">付近に到着後、店舗へ電話し、案内を受けます。</small></dd></div><div><dt>最寄り駅</dt><dd>難波駅・心斎橋駅・長堀橋駅</dd></div><div><dt>営業時間</dt><dd>10:00〜最大24:00（状況により早期閉店あり）</dd></div><div><dt>電話番号</dt><dd>090-9403-8899</dd></div><div><dt>入店条件</dt><dd>単独男性35歳以上・単独女性20歳以上</dd></div></dl></section><section class="shop-section"><h4 class="shop-section-heading">GENTLYの料金・営業時間</h4><div class="price-table-wrap"><table class="price-table"><thead><tr><th>区分</th><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><td>初回入会金</td><td>10,000円</td><td>無料</td><td>4,000円</td></tr><tr><td>20:00までの入場</td><td>7,000円</td><td>無料</td><td>5,000円</td></tr><tr><td>20:00以降の入場</td><td>4,000円</td><td>無料</td><td>3,000円</td></tr></tbody></table></div><p class="shop-detail-note">金・土・祝前日の20:00以降は男性・カップル各＋1,000円。土・日・祝日の20:00までの入場は各＋2,000円。女性はドリンク無料、男性はソフトドリンク無料、アルコールは2杯1,000円。その他の入店条件も公式サイトでご確認ください。</p><details class="sim-toggle"><summary>料金シミュレーションを表示する</summary><div class="price-note"><div class="simulation-case"><p class="simulation-heading">① 新規の単独男性が平日18時に入店する場合</p><p class="simulation-condition">来店予告あり・アルコールなし</p><div class="simulation-breakdown"><p>入会金：10,000円</p><p>入場料（割引後）：6,000円</p></div><p class="simulation-total">合計： <strong>16,000円</strong></p></div><div class="simulation-case"><p class="simulation-heading">② 新規の単独男性が土曜日21時に入店する場合</p><p class="simulation-condition">来店予告あり・アルコールなし</p><div class="simulation-breakdown"><p>入会金：10,000円</p><p>入場料（割引後）：3,000円</p><p>休日料金：1,000円</p></div><p class="simulation-total">合計： <strong>14,000円</strong></p></div><p class="simulation-disclaimer">※上記は指定の来店予告割引を適用した場合の計算例です。割引の適用条件・最新料金は公式サイトでご確認ください。</p></div></details></section></div></details><div class="shop-actions"><a class="official-button" href="https://nasty-osaka.com/" rel="noopener noreferrer" target="_blank">GENTLY公式サイトを見る ↗</a><a class="sub-link" href="https://nasty-osaka.com/#system" rel="noopener noreferrer" target="_blank">公式サイトで最新の料金を確認 ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="4" id="rank-3-second-namba"><div class="shop-photo-placeholder"><img alt="セカンド難波の店舗写真" loading="lazy" onerror="this.hidden=true" src="image/second-namba.jpg"/><span>店舗写真 05</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-rose"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 4位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">Second難波<span class="shop-heading-keyword">谷町九丁目のハプニングバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>谷町九丁目駅近くでアクセスが良い</li><li>昔ながらのハプバーの雰囲気を楽しめる</li><li>広すぎず狭すぎない、ちょうど良い店内の広さ</li><li>男女両方のスタッフが在籍</li><li>長年通っている常連客が多く、客層が親しみやすい</li><li>お客様同士の交流が生まれやすい店内構造</li><li>オーナーやスタッフの接客が丁寧</li><li>コスプレやアメニティも充実</li><li>店内に清潔感があり、居心地が良い</li><li>初心者から経験者まで楽しみやすい</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>Second難波（セカンドナンバ）は、もともと難波にあったお店ですが、移転し、現在は大阪・谷町九丁目で営業しているハプニングバーです。</p><p>難波からも比較的近く、谷町九丁目駅からアクセスしやすい立地も魅力の一つです。</p><p>店内は広すぎず狭すぎず、昔ながらのハプバーらしい内装や雰囲気があり、非日常的な気分を味わうことができます。</p><p>男女両方のスタッフが在籍しており、オーナーの人柄や常連さんの親しみやすさも、このお店の魅力だと思います。</p><p>大型店舗とはまた違った良さがあり、お客様同士の距離が近く、自然な交流を楽しめるのがSecond難波の特徴です。</p><p>大阪で昔ながらのハプニングバー文化を味わいたい方や、混雑を避けて自分のペースで楽しみたい方には、ぜひおすすめしたいお店です。</p></div></details></section><details class="v3-shop-info" id="rank-3-second-namba-minami-second-namba"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section"><h4 class="shop-section-heading">基本情報</h4><dl class="facts"><div><dt>店名</dt><dd>セカンド難波</dd></div><div><dt>所在地</dt><dd>大阪市中央区谷町9丁目付近<small class="address-note">谷町九丁目駅に到着後、店舗へ電話し、案内を受けます。</small></dd></div><div><dt>最寄り駅</dt><dd>谷町九丁目駅 2番出口から徒歩約1〜2分</dd></div><div><dt>営業時間</dt><dd>水・木・日 13:00〜23:00／金・土 13:00〜翌5:00</dd></div><div><dt>定休日</dt><dd>月曜日・火曜日</dd></div><div><dt>電話番号</dt><dd>070-9092-3634</dd></div></dl></section><section class="shop-section"><h4 class="shop-section-heading">セカンド難波の料金・営業時間</h4><h5>入会金（初来店時のみ）</h5>
+<div class="price-table-wrap"><table class="price-table"><thead><tr><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><td>5,000円</td><td>無料</td><td>6,000円</td></tr></tbody></table></div>
+<h5>曜日・時間帯別の入場料</h5>
+<div class="price-table-wrap second-entry-scroll"><table class="price-table">
+<thead><tr><th>曜日・時間帯</th><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead>
+<tbody>
+<tr><td>水・木・日<br/>13:00〜23:00</td><td>10,000円</td><td>無料※</td><td>10,000円</td></tr>
+<tr><td>金・土・祝前日<br/>1部（13:00〜19:00）</td><td>10,000円</td><td>無料※</td><td>10,000円</td></tr>
+<tr><td>金・土・祝前日<br/>2部（19:00以降）</td><td>12,000円</td><td>無料※</td><td>12,000円</td></tr>
+</tbody>
+</table></div><p class="shop-detail-note">※単独女性は事前の掲示板投稿で無料、投稿なしの場合は1,000円。男性・カップルは来店予告投稿で上記料金から1,000円引き。1部から2部への延長は5,000円。各料金に飲み放題を含みます。最新の適用条件は公式サイトをご確認ください。</p></section></div></details><div class="shop-actions"><a class="official-button" href="https://www.secondoasis.net/" rel="noopener noreferrer" target="_blank">セカンド難波公式サイトを見る ↗</a><a class="sub-link" href="https://www.secondoasis.net/%E6%96%99%E9%87%91%E6%A1%88%E5%86%85" rel="noopener noreferrer" target="_blank">公式サイトで最新の料金を確認 ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article><article class="shop-card" data-editorial-rank="5" id="rank-red-dragon"><div class="shop-photo-placeholder"><img alt="RED DRAGON 本店の店舗写真（追加予定）" loading="lazy" onerror="this.hidden=true" src="image/red-dragon.jpg"/><span>店舗写真（準備中）</span></div><div class="shop-heading"><span class="shop-number rank-sparkle rank-rose"><span aria-hidden="true" class="rank-star rank-star-left">✦</span>おすすめ 5位<span aria-hidden="true" class="rank-star rank-star-right">✦</span></span><h3 class="shop-name">RED DRAGON 本店<span class="shop-heading-keyword">大阪・心斎橋の24時間営業ハプバー</span></h3></div><section class="shop-section"><h4 class="shop-section-heading">おすすめポイント</h4><ul class="detail-list feature-diamond-list"><li>24時間営業で、時間を気にせず来店できる</li><li>ハプバー営業だけでなく、猥談営業も行っている</li><li>店内が3つのフロアに分かれている</li><li>フロアごとに異なる雰囲気を楽しめる</li><li>個性豊かで面白いスタッフが多い</li><li>お酒好きなお客様が多く、飲みながら交流を楽しめる</li><li>深夜や早朝でも利用しやすい</li><li>一般的なハプバーとは異なる独自の営業スタイル</li></ul></section><section class="operator-comment-section"><details class="operator-comment-toggle"><summary>運営者コメントを見る</summary><div class="operator-comment-content"><p>レッドドラゴンは、大阪では珍しい24時間営業のハプバー（ハプニングバー）で、深夜や早朝など、時間帯を気にせず遊びに行けるのが魅力のお店です。</p><p>大阪では珍しい3階建てのハプバーで、1階はバースペース、2階はボックススペース、3階はハプニングスペースと、フロアごとに楽しめる空間が分かれています。</p><p>スタッフは明るく面白い方が多い印象です。しっとりと落ち着いた雰囲気よりも、みんなでワイワイ盛り上がるのが好きな方には、レッドドラゴンがおすすめです。</p><p>また、オーナーさんはあまりお店に出ていませんが、話し好きでとても面白い方なので、ぜひ一度会ってみてほしいです。</p><p>ただ、なかなかのレア出勤なので、会えたらラッキーかもしれません（笑）。ぜひ会えるまで通ってみてください！</p><p>時間を気にせず遊びたい方や、賑やかな雰囲気を楽しみたい方には、ぜひ一度足を運んでいただきたいハプバーです。</p></div></details></section><details class="v3-shop-info" id="minami-red-dragon"><summary>基本情報・料金・営業時間を見る</summary><div class="v3-detail-body"><section class="shop-section"><h4 class="shop-section-heading">基本情報</h4><dl class="facts"><div><dt>店名</dt><dd>RED DRAGON 本店</dd></div><div><dt>所在地</dt><dd>大阪市中央区心斎橋筋2丁目3-32付近（来店時の目印・店舗所在地は要確認）</dd></div><div><dt>最寄り駅</dt><dd>心斎橋駅・なんば駅</dd></div><div><dt>営業時間</dt><dd>1部 11:00〜19:30／2部 19:30〜翌5:00／3部 翌2:00〜11:00</dd></div><div><dt>電話番号</dt><dd><a href="tel:0664848827">06-6484-8827</a></dd></div></dl><p class="shop-detail-note">20歳以上が対象。来店前に店舗へ電話して詳細をご確認ください。</p></section><section class="shop-section esz-info"><h4 class="shop-section-heading">料金・利用案内</h4><h5>入会金（初回のみ）</h5><div class="esz-table-wrap"><table class="esz-table"><thead><tr><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><td>5,000円</td><td>無料</td><td>5,000円</td></tr></tbody></table></div><h5>時間帯別の入場料</h5><div class="esz-table-wrap"><table class="esz-table esz-time-table"><thead><tr><th>時間帯</th><th>単独男性</th><th>単独女性</th><th>カップル</th></tr></thead><tbody><tr><th scope="row">1部<small>11:00〜19:30</small></th><td>5,000円</td><td>0円</td><td>5,000円</td></tr><tr><th scope="row">2部<small>19:30〜翌5:00</small></th><td>7,000円</td><td>0円</td><td>7,000円</td></tr><tr><th scope="row">3部<small>翌2:00〜11:00</small></th><td>5,000円</td><td>0円</td><td>5,000円</td></tr></tbody></table></div><p class="shop-detail-note">カップル料金は2名分です。1部：男性4コイン・カップル8コイン、2部・3部：男性・カップル各4コイン。女性は飲み放題です。</p><p class="shop-detail-note">2部と3部が重なる深夜2:00〜5:00の適用料金や時間帯をまたぐ場合の扱いは、来店前に店舗へご確認ください。掲載金額の税区分も店舗へご確認ください。</p></section></div></details><div class="shop-actions"><a class="official-button" href="https://reddragon-osaka.com" rel="noopener noreferrer" target="_blank">RED DRAGON 本店の公式サイトを見る ↗</a><a class="back-to-list" href="#contents">↑ 目次に戻る</a></div></article></div></div></div></section><section class="section tinted" id="minami">
 <div class="container">
 <div class="section-heading"><div aria-hidden="true" class="editorial-mark"><span>MINAMI</span></div><h2>難波・心斎橋（ミナミ）のその他のハプニングバー一覧</h2><div aria-hidden="true" class="editorial-divider"></div><div class="v3-intro"><p>ここまで3つのランキングをご紹介しましたが、難波・心斎橋（ミナミ）エリアには、ランキング掲載店舗以外にも数多くの魅力的なハプニングバーが存在します。</p><p>今回、3つのランキングすべてで1位となったMadonna（マドンナ）は、全国的にも知名度のある店舗です。個人的には「東京ならスカーレット東京、大阪ならマドンナ」と思うほど、大阪に来た際には一度は訪れていただきたいお店です。</p><p>もちろん、大阪にはほかにも魅力的なハプバーがたくさんあります。各店舗の特徴や雰囲気を参考にしながら、ぜひ自分に合ったお店を見つけてみてください。</p></div></div>
 <div class="night-guide">
