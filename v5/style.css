@@ -820,3 +820,29 @@ a:focus-visible,summary:focus-visible{outline-color:#ffc2dc}
 .v2-home #contents.v5-contents .toc>a[href="#minami-ranking"] .v5-icon{width:19px;height:19px}
 .v2-home #contents.v5-contents .toc>a[href="#minami-ranking"] .v5-chevron{font-size:19px}
 }
+
+/* V5 final hero: restrained gold and rose, no changes to navigation buttons. */
+.v2-home .v5-hero.hero {
+  background: linear-gradient(180deg,rgba(14,7,15,.12) 0%,rgba(18,8,17,.18) 68%,#100810 100%), url('image/hero-osaka-final.webp') center center/cover no-repeat;
+  background-color:#100810;
+}
+.v2-home .v5-hero .hero-copy { max-width: 900px; margin-inline:auto; }
+.v2-home .v5-hero .v5-crown { margin:0 auto 5px; line-height:1; }
+.v2-home .v5-hero .v5-crown .v5-icon { width:54px;height:38px;filter:drop-shadow(0 2px 3px #140810) drop-shadow(0 0 4px #e4bc8040); }
+.v2-home .v5-hero .eyebrow { display:flex;align-items:center;justify-content:center;gap:9px;font:700 clamp(9px,1.2vw,13px)/1.5 Georgia,serif;letter-spacing:.13em;color:#eac78f;white-space:nowrap; }
+.v2-home .v5-hero .eyebrow::before,.v2-home .v5-hero .eyebrow::after { content:'';width:clamp(10px,5vw,48px);height:1px;background:linear-gradient(90deg,transparent,#df9bb9,transparent);box-shadow:0 0 5px #d76b9b45; }
+.v2-home .v5-hero h1 { font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:800;font-size:clamp(27px,4.2vw,54px);line-height:1.27;letter-spacing:-.025em;color:#fff9f6;margin:12px 0 0;text-shadow:0 2px 5px #090409,0 0 8px #e35c9820; }
+.v2-home .v5-hero .v5-hero-alias { font-size:.64em;white-space:nowrap;letter-spacing:.01em; }
+.v2-home .v5-hero h1 em { display:inline-block;font-size:.86em;letter-spacing:-.035em;white-space:nowrap;color:#f3c6a6;text-shadow:none; }
+@supports ((-webkit-background-clip:text) or (background-clip:text)) {
+ .v2-home .v5-hero h1 em { background:linear-gradient(100deg,#f5d58a 5%,#f5c4a2 47%,#f4a9cc 95%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 2px #170711); }
+}
+.v2-home .v5-hero h1::after { content:'';display:block;width:min(76%,480px);height:2px;margin:13px auto 0;background:linear-gradient(90deg,transparent,#c7729a80,#f6c1d8,#c7729a80,transparent);box-shadow:0 0 7px #d34c8650;border-radius:50%; }
+@media(max-width:800px) {
+ .v2-home .v5-hero.hero { background:linear-gradient(180deg,rgba(16,8,17,.12),rgba(16,8,17,.18) 65%,#100810 100%),url('image/hero-osaka-final.webp') center top/100% 100% no-repeat; }
+ .v2-home .v5-hero h1 { font-size:clamp(22px,7.1vw,43px);line-height:1.36;margin-top:10px; }
+ .v2-home .v5-hero h1 em { font-size:.83em; }
+ .v2-home .v5-hero .v5-crown .v5-icon { width:43px;height:31px; }
+ .v2-home .v5-hero .eyebrow { font-size:clamp(8px,2.5vw,12px);gap:6px; }
+ .v2-home .v5-hero h1::after { margin-top:10px; }
+}
